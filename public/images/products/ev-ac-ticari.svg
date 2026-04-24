@@ -1,0 +1,10 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" rx="32" fill="#F8FAFC"/>
+  <rect x="94" y="108" width="284" height="370" rx="28" fill="#0F172A"/>
+  <rect x="428" y="108" width="284" height="370" rx="28" fill="#0F172A"/>
+  <rect x="138" y="152" width="196" height="92" rx="18" fill="#22C55E"/>
+  <rect x="472" y="152" width="196" height="92" rx="18" fill="#22C55E"/>
+  <path d="M154 532H662" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"/>
+  <path d="M716 214H794" stroke="#F97316" stroke-width="18" stroke-linecap="round"/>
+  <text x="98" y="70" fill="#0F172A" font-family="Arial, sans-serif" font-size="40" font-weight="700">Ticari AC istasyon</text>
+</svg>

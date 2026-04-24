@@ -1,0 +1,10 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="40" fill="#F8FAFC"/>
+  <rect x="88" y="86" width="1024" height="588" rx="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <path d="M182 522L356 354L522 448L682 278L874 384L1018 242" stroke="#F97316" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="682" cy="278" r="28" fill="#0F172A"/>
+  <circle cx="682" cy="278" r="14" fill="#FFFFFF"/>
+  <path d="M682 304L646 392H718L682 304Z" fill="#0F172A"/>
+  <text x="150" y="156" fill="#0F172A" font-family="Arial, sans-serif" font-size="48" font-weight="700">Wawa Power iletisim noktasi</text>
+  <text x="734" y="284" fill="#0F172A" font-family="Arial, sans-serif" font-size="30">Konya</text>
+</svg>

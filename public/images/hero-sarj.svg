@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#0F172A"/>
+  <circle cx="932" cy="186" r="178" fill="#F97316" fill-opacity="0.24"/>
+  <circle cx="228" cy="732" r="200" fill="#22C55E" fill-opacity="0.16"/>
+  <rect x="130" y="180" width="260" height="520" rx="28" fill="#13243D" stroke="#F97316" stroke-width="4"/>
+  <rect x="166" y="218" width="188" height="118" rx="18" fill="#0B1221"/>
+  <rect x="188" y="246" width="144" height="62" rx="14" fill="#22C55E" fill-opacity="0.9"/>
+  <path d="M250 408C250 378.177 274.177 354 304 354H672C719.496 354 758 392.504 758 440V670H304C274.177 670 250 645.823 250 616V408Z" fill="#13243D"/>
+  <path d="M720 610H936C988.467 610 1031 567.467 1031 515C1031 462.533 988.467 420 936 420H804" stroke="#F8FAFC" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="356" cy="668" r="58" fill="#1E293B" stroke="#CBD5E1" stroke-width="14"/>
+  <circle cx="692" cy="668" r="58" fill="#1E293B" stroke="#CBD5E1" stroke-width="14"/>
+  <path d="M620 236H930V350C930 424.006 870.006 484 796 484H620V236Z" fill="#0B1221" stroke="#F97316" stroke-width="4"/>
+  <text x="690" y="326" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="64" font-weight="700">22 kW</text>
+  <text x="150" y="114" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="52" font-weight="700">Wawa Power</text>
+  <text x="150" y="774" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="34">Konya EV sarj ve enerji altyapisi</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="1200" height="780" viewBox="0 0 1200 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="780" rx="40" fill="#FFF7ED"/>
+  <rect x="74" y="84" width="1052" height="612" rx="30" fill="#FFFFFF" stroke="#FED7AA" stroke-width="4"/>
+  <rect x="132" y="166" width="178" height="108" rx="24" fill="#0F172A"/>
+  <rect x="358" y="166" width="178" height="108" rx="24" fill="#F97316"/>
+  <rect x="584" y="166" width="178" height="108" rx="24" fill="#0F172A"/>
+  <rect x="810" y="166" width="178" height="108" rx="24" fill="#22C55E"/>
+  <path d="M221 274V378H447V274" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M447 274V378H673V274" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M673 274V378H899V274" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <rect x="172" y="430" width="856" height="188" rx="26" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="4"/>
+  <path d="M318 548H882" stroke="#CBD5E1" stroke-width="12" stroke-linecap="round"/>
+  <path d="M318 496H742" stroke="#F97316" stroke-width="14" stroke-linecap="round"/>
+  <text x="154" y="136" fill="#0F172A" font-family="Arial, sans-serif" font-size="48" font-weight="700">Kurulum akisi</text>
+  <text x="170" y="228" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="700">Kesif</text>
+  <text x="389" y="228" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="700">Teklif</text>
+  <text x="620" y="228" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="700">Montaj</text>
+  <text x="853" y="228" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="700">Devreye alma</text>
+</svg>
