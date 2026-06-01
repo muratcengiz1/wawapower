@@ -226,6 +226,10 @@ export function InquiryForm({
             <option value="sarj-kurulum">Şarj İstasyonu Kurulumu</option>
             <option value="ges-danismanlik">GES Danışmanlık</option>
             <option value="site-yoneticileri">Site Yöneticileri İçin</option>
+            <option value="scada">SCADA Yapım İşleri</option>
+            <option value="og-ag-sebekesi">OG-AG Elektrik Şebekesi</option>
+            <option value="yeralti-tesisleri">Yeraltı Tesisleri</option>
+            <option value="enerji-nakil-hatlari">Enerji Nakil Hatları</option>
             <option value="urun-teklifi">Ürün Teklifi</option>
             <option value="genel">Genel Bilgi</option>
           </select>

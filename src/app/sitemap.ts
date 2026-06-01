@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { blogPosts } from "@/data/blog";
+import { infrastructureServices } from "@/data/infrastructure-services";
 import { products } from "@/data/products";
 import { transformers } from "@/data/transformers";
 import { absoluteUrl } from "@/lib/site";
@@ -28,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/hizmetler/sarj-istasyonu-kurulum",
     "/hizmetler/ges-danismanlik",
     "/hizmetler/site-yoneticileri-icin",
+    ...Object.values(infrastructureServices).map((service) => service.path),
   ];
 
   return [

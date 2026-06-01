@@ -1,8 +1,8 @@
 <svg width="900" height="560" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="900" height="560" rx="28" fill="#F8FAFC"/>
   <rect x="140" y="164" width="628" height="244" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="6"/>
-  <rect x="208" y="220" width="128" height="132" rx="18" fill="#0F172A"/>
-  <rect x="394" y="220" width="128" height="132" rx="18" fill="#F97316"/>
+  <rect x="208" y="220" width="128" height="132" rx="18" fill="#2D65A9"/>
+  <rect x="394" y="220" width="128" height="132" rx="18" fill="#5A0E27"/>
   <rect x="580" y="220" width="128" height="132" rx="18" fill="#22C55E"/>
-  <text x="110" y="104" fill="#0F172A" font-family="Arial, sans-serif" font-size="40" font-weight="700">Trafo seçiminde 5 kritik faktör</text>
+  <text x="110" y="104" fill="#2D65A9" font-family="Arial, sans-serif" font-size="40" font-weight="700">Trafo seçiminde 5 kritik faktör</text>
 </svg>

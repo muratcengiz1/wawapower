@@ -15,6 +15,10 @@ export type LeadType =
   | "sarj-kurulum"
   | "ges-danismanlik"
   | "site-yoneticileri"
+  | "scada"
+  | "og-ag-sebekesi"
+  | "yeralti-tesisleri"
+  | "enerji-nakil-hatlari"
   | "urun-teklifi"
   | "genel";
 
@@ -108,6 +112,11 @@ export interface ProcessStep {
 export interface NavigationItem {
   href: string;
   label: string;
+}
+
+export interface NavigationGroup {
+  title: string;
+  items: NavigationItem[];
 }
 
 export interface BreadcrumbItem {

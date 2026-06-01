@@ -1,13 +1,13 @@
 <svg width="1200" height="780" viewBox="0 0 1200 780" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="1200" height="780" rx="40" fill="#F0FDF4"/>
-  <circle cx="956" cy="164" r="114" fill="#F97316" fill-opacity="0.18"/>
+  <circle cx="956" cy="164" r="114" fill="#5A0E27" fill-opacity="0.18"/>
   <rect x="92" y="94" width="1016" height="592" rx="34" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="4"/>
   <path d="M168 544L346 394L510 470L690 318L876 406L1030 244" stroke="#22C55E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="174" y="246" width="152" height="132" rx="24" fill="#0F172A"/>
+  <rect x="174" y="246" width="152" height="132" rx="24" fill="#2D65A9"/>
   <rect x="380" y="246" width="152" height="132" rx="24" fill="#22C55E"/>
-  <rect x="586" y="246" width="152" height="132" rx="24" fill="#0F172A"/>
+  <rect x="586" y="246" width="152" height="132" rx="24" fill="#2D65A9"/>
   <rect x="792" y="246" width="152" height="132" rx="24" fill="#22C55E"/>
-  <text x="138" y="166" fill="#0F172A" font-family="Arial, sans-serif" font-size="48" font-weight="700">GES proje yolculugu</text>
+  <text x="138" y="166" fill="#2D65A9" font-family="Arial, sans-serif" font-size="48" font-weight="700">GES proje yolculugu</text>
   <text x="196" y="320" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Fizibilite</text>
   <text x="418" y="320" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Lisans</text>
   <text x="604" y="320" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Mühendislik</text>

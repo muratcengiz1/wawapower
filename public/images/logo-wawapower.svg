@@ -1,0 +1,16 @@
+﻿<svg width="520" height="150" viewBox="0 0 520 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="150" rx="24" fill="white"/>
+  <path d="M53 42H99L109 57H72L82 71H119L129 86H92L102 101H147L133 116H84L53 42Z" fill="#2D65A9"/>
+  <path d="M150 42H196L206 57H169L179 71H216L226 86H189L199 101H244L230 116H181L150 42Z" fill="#2D65A9"/>
+  <path d="M244 42H295L272 69H307L260 116H228L251 86H216L244 42Z" fill="#5A0E27"/>
+  <path d="M307 42H358L335 69H370L323 116H291L314 86H279L307 42Z" fill="#5A0E27"/>
+  <text x="22" y="138" fill="#2D65A9" font-family="Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="2.2">
+    ENERJİ DANIŞMANLIK MÜHENDİSLİK TEKNOLOJİ
+  </text>
+  <text x="0" y="118" fill="#2D65A9" font-family="Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">
+    WAWA
+  </text>
+  <text x="252" y="118" fill="#5A0E27" font-family="Arial, sans-serif" font-size="56" font-weight="400" letter-spacing="-1">
+    POWER
+  </text>
+</svg>

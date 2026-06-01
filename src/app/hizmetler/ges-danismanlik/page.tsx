@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/shared/JsonLd";
 import { PageHero } from "@/components/shared/PageHero";
 import { SavingsCalculator } from "@/components/shared/SavingsCalculator";
 import { gesFaqs, gesProcess } from "@/data/services";
-import { createMetadata, getServiceSchema } from "@/lib/site";
+import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "GES Danışmanlık | Wawa Power — Konya",
@@ -30,6 +30,7 @@ export default function GesConsultingPage() {
           leadType: "ges-danismanlik",
         })}
       />
+      <JsonLd data={getFaqPageSchema(gesFaqs)} />
       <PageHero
         eyebrow="GES Danışmanlık"
         title="GES Projenizde Başından Sonuna Yanınızdayız"

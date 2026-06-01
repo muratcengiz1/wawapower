@@ -10,7 +10,7 @@ import {
   siteManagerReasons,
   siteManagerSteps,
 } from "@/data/services";
-import { createMetadata, getServiceSchema } from "@/lib/site";
+import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Site Yöneticileri İçin Şarj Çözümleri | Wawa Power — Konya",
@@ -34,6 +34,7 @@ export default function SiteManagersPage() {
           leadType: "site-yoneticileri",
         })}
       />
+      <JsonLd data={getFaqPageSchema(siteManagerFaqs)} />
       <PageHero
         eyebrow="B2B Çözümler"
         title="Sitenize Değer Katın, Sakinlerinize Hizmet Sunun"

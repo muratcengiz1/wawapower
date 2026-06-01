@@ -1,9 +1,9 @@
 <svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="900" height="620" rx="32" fill="#FFF7ED"/>
-  <rect x="140" y="100" width="230" height="390" rx="28" fill="#0F172A"/>
+  <rect x="140" y="100" width="230" height="390" rx="28" fill="#2D65A9"/>
   <rect x="178" y="138" width="154" height="92" rx="18" fill="#22C55E"/>
-  <path d="M510 366H726C768.422 366 802.8 331.622 802.8 289.2C802.8 246.778 768.422 212.4 726 212.4H610" stroke="#0F172A" stroke-width="20" stroke-linecap="round"/>
+  <path d="M510 366H726C768.422 366 802.8 331.622 802.8 289.2C802.8 246.778 768.422 212.4 726 212.4H610" stroke="#2D65A9" stroke-width="20" stroke-linecap="round"/>
   <circle cx="520" cy="484" r="54" fill="#1E293B" stroke="#CBD5E1" stroke-width="14"/>
   <circle cx="724" cy="484" r="54" fill="#1E293B" stroke="#CBD5E1" stroke-width="14"/>
-  <text x="140" y="70" fill="#0F172A" font-family="Arial, sans-serif" font-size="40" font-weight="700">AC bireysel sarj ünitesi</text>
+  <text x="140" y="70" fill="#2D65A9" font-family="Arial, sans-serif" font-size="40" font-weight="700">AC bireysel sarj ünitesi</text>
 </svg>

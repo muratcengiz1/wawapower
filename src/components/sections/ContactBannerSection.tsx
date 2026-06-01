@@ -6,13 +6,13 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 /**
- * Renders the final orange CTA banner on the home page.
+ * Renders the final CTA banner on the home page.
  */
 export function ContactBannerSection() {
   return (
     <section className="pb-8 pt-8 sm:pb-14">
       <div className="section-shell">
-        <div className="gradient-orange overflow-hidden rounded-[2.5rem] px-6 py-10 text-white shadow-[0_28px_70px_-35px_rgba(249,115,22,0.8)] sm:px-10 sm:py-12">
+        <div className="gradient-primary overflow-hidden rounded-[2.5rem] px-6 py-10 text-white shadow-[0_28px_70px_-35px_rgba(90,14,39,0.55)] sm:px-10 sm:py-12">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="space-y-4">
               <span className="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-white/90">

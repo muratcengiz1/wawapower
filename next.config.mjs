@@ -7,6 +7,28 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 const withMDX = createMDX();
 
+const isDev = process.env.NODE_ENV !== "production";
+
+const scriptSrc = [
+  "script-src 'self' 'unsafe-inline'",
+  isDev ? "'unsafe-eval'" : "",
+  "https://www.googletagmanager.com",
+  "https://www.google.com",
+  "https://www.gstatic.com",
+]
+  .filter(Boolean)
+  .join(" ");
+
+const connectSrc = [
+  "connect-src 'self'",
+  isDev ? "ws://localhost:* ws://127.0.0.1:*" : "",
+  "https://www.google-analytics.com",
+  "https://vitals.vercel-insights.com",
+  "https://www.google.com",
+]
+  .filter(Boolean)
+  .join(" ");
+
 const securityHeaders = [
   { key: "X-Frame-Options", value: "DENY" },
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -19,11 +41,11 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google.com https://www.gstatic.com",
+      scriptSrc,
       "style-src 'self' 'unsafe-inline'",
       "font-src 'self' data:",
       "img-src 'self' data: https:",
-      "connect-src 'self' https://www.google-analytics.com https://vitals.vercel-insights.com https://www.google.com",
+      connectSrc,
       "frame-src https://www.google.com",
       "object-src 'none'",
       "base-uri 'self'",

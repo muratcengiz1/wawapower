@@ -1,4 +1,4 @@
-import type { NavigationItem, ServiceArea, StatItem } from "@/types";
+import type { NavigationGroup, NavigationItem, ServiceArea, StatItem } from "@/types";
 
 /**
  * Shared brand and contact configuration for the site shell.
@@ -7,13 +7,25 @@ export const siteConfig = {
   name: "Wawa Power",
   shortName: "Wawa Power",
   url: "https://wawapower.com",
+  tagline: "Enerji Danışmanlık Mühendislik Teknoloji",
   description:
-    "Konya ve çevre illerde elektrikli araç şarj istasyonu kurulumu, GES danışmanlığı ve enerji ekipmanları çözümleri sunan Wawa Power.",
-  phoneDisplay: "0 (555) 123 45 67",
-  phoneRaw: "+905551234567",
-  whatsappUrl: "https://wa.me/905551234567",
+    "Elektrikli Araç Şarj İstasyonları, Yenilenebilir Enerji Santralleri, SCADA Yapım İşleri, OG-AG Elektrik Şebekesi, Yeraltı Tesisleri ve Enerji Nakil Hatlarının projelendirilmesi, tesis edilmesi ve danışmanlığı üzerine faaliyet göstermektedir.",
+  seoDescription:
+    "Konya merkezli Wawa Power; EV şarj istasyonu kurulumu, GES danışmanlığı, SCADA, OG-AG şebeke ve enerji nakil hattı projeleri sunar.",
+  phoneDisplay: "+90 533 499 81 50",
+  phoneRaw: "+905334998150",
+  whatsappUrl: "https://wa.me/905334998150",
   email: "info@wawapower.com",
-  addressLine: "Konya, Türkiye",
+  secondaryEmail: "mzc@wawapower.com",
+  emails: ["info@wawapower.com", "mzc@wawapower.com"],
+  addressLine:
+    "Büsan Özel OSB Fevzi Çakmak Mah. Medcezir Cad. KTM B Blok No:8 Daire:125 Karatay / Konya",
+  streetAddress:
+    "Büsan Özel OSB Fevzi Çakmak Mah. Medcezir Cad. KTM B Blok No:8 Daire:125",
+  addressLocality: "Karatay",
+  addressRegion: "Konya",
+  addressCountry: "TR",
+  logoPath: "/images/logo-wawapower.svg",
   provinces: ["Konya", "Karaman", "Aksaray", "Niğde", "Kayseri"],
 };
 
@@ -51,6 +63,56 @@ export const serviceNavigation: NavigationItem[] = [
     href: "/hizmetler/site-yoneticileri-icin",
     label: "Site Yöneticileri İçin",
   },
+  { href: "/hizmetler/scada-yapim-isleri", label: "SCADA Yapım İşleri" },
+  {
+    href: "/hizmetler/og-ag-elektrik-sebekesi",
+    label: "OG-AG Elektrik Şebekesi",
+  },
+  { href: "/hizmetler/yeralti-tesisleri", label: "Yeraltı Tesisleri" },
+  {
+    href: "/hizmetler/enerji-nakil-hatlari",
+    label: "Enerji Nakil Hatları",
+  },
+];
+
+/**
+ * Service navigation grouped by business segment for the mega menu.
+ */
+export const serviceNavigationGroups: NavigationGroup[] = [
+  {
+    title: "Elektrikli Şarj İstasyonu İşleri",
+    items: [
+      {
+        href: "/hizmetler/sarj-istasyonu-kurulum",
+        label: "Şarj İstasyonu Kurulumu",
+      },
+      {
+        href: "/hizmetler/site-yoneticileri-icin",
+        label: "Site Yöneticileri İçin",
+      },
+    ],
+  },
+  {
+    title: "Elektrik İşleri",
+    items: [
+      { href: "/hizmetler/ges-danismanlik", label: "GES Danışmanlık" },
+      {
+        href: "/hizmetler/og-ag-elektrik-sebekesi",
+        label: "OG-AG Elektrik Şebekesi",
+      },
+      { href: "/hizmetler/scada-yapim-isleri", label: "SCADA Yapım İşleri" },
+    ],
+  },
+  {
+    title: "Saha & Müteahhitlik Projeleri",
+    items: [
+      { href: "/hizmetler/yeralti-tesisleri", label: "Yeraltı Tesisleri" },
+      {
+        href: "/hizmetler/enerji-nakil-hatlari",
+        label: "Enerji Nakil Hatları",
+      },
+    ],
+  },
 ];
 
 /**
@@ -73,14 +135,6 @@ export const footerGroups = [
     title: "Hizmetler",
     links: serviceNavigation,
   },
-  {
-    title: "İletişim",
-    links: [
-      { href: `tel:${siteConfig.phoneRaw}`, label: siteConfig.phoneDisplay },
-      { href: `mailto:${siteConfig.email}`, label: siteConfig.email },
-      { href: "/iletisim", label: "Konya, Türkiye" },
-    ],
-  },
 ];
 
 /**
@@ -90,27 +144,32 @@ export const serviceAreas: ServiceArea[] = [
   {
     il: "Konya",
     oncelikli: true,
-    aciklama: "Merkez ofis, keşif ve devreye alma ekipleri aynı gün sahada.",
+    aciklama:
+      "Merkez ofis, keşif ve saha koordinasyonu ile aynı gün planlama esnekliği.",
   },
   {
     il: "Karaman",
     oncelikli: true,
-    aciklama: "Ticari şarj ve site projelerinde düzenli saha desteği.",
+    aciklama:
+      "Şarj altyapısı, enerji danışmanlığı ve OG-AG proje desteği için aktif saha erişimi.",
   },
   {
     il: "Aksaray",
     oncelikli: true,
-    aciklama: "Kurulum, bakım ve ürün tedarik süreçlerinde hızlı erişim.",
+    aciklama:
+      "Kurulum, bakım ve projelendirme süreçlerinde hızlı erişim sağlanan hizmet bölgesi.",
   },
   {
     il: "Niğde",
     oncelikli: false,
-    aciklama: "GES fizibilite ve çok noktalı EV şarj projeleri için aktif saha.",
+    aciklama:
+      "GES fizibilite, enerji nakil hattı ve saha uygulama projelerinde hizmet verilmektedir.",
   },
   {
     il: "Kayseri",
     oncelikli: false,
-    aciklama: "Kurumsal şarj altyapısı ve trafo çözümleri için proje desteği.",
+    aciklama:
+      "Kurumsal enerji altyapısı, trafo ve şebeke projeleri için proje bazlı destek sunulmaktadır.",
   },
 ];
 
@@ -125,10 +184,15 @@ export const referenceStats: StatItem[] = [
 ];
 
 /**
- * Social links displayed in the footer.
+ * Social links displayed in the footer and contact page.
  */
 export const socialLinks = [
-  { href: "https://www.instagram.com", label: "Instagram" },
-  { href: "https://www.linkedin.com", label: "LinkedIn" },
-  { href: "https://www.facebook.com", label: "Facebook" },
+  {
+    href: "https://www.instagram.com/wawa.power/",
+    label: "Instagram",
+  },
+  {
+    href: "https://tr.linkedin.com/company/wawa-power",
+    label: "LinkedIn",
+  },
 ];

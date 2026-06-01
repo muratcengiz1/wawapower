@@ -28,7 +28,7 @@ export function PageHero({
         className={cn(
           "absolute inset-x-0 top-0 h-full",
           accent === "primary"
-            ? "bg-[radial-gradient(circle_at_top_left,rgba(249,115,22,0.12),transparent_32%)]"
+            ? "bg-[radial-gradient(circle_at_top_left,rgba(90,14,39,0.12),transparent_32%)]"
             : "bg-[radial-gradient(circle_at_top_left,rgba(34,197,94,0.16),transparent_32%)]"
         )}
       />

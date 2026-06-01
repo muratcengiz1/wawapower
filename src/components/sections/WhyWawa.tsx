@@ -3,11 +3,11 @@ import { CheckCircle2 } from "lucide-react";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 
 const reasons = [
-  "Konya merkezli, 24 saat teknik destek",
-  "EPDK lisanslı mühendis kadrosu",
-  "Satış + kurulum + bakım tek elden",
-  "Konya, Karaman, Aksaray, Niğde, Kayseri hizmet ağı",
-  "Ücretsiz keşif ve fizibilite",
+  "Konya merkezli saha koordinasyonu ve hızlı keşif planlaması",
+  "SCADA, OG-AG elektrik şebekesi ve enerji nakil hatlarında çok disiplinli yaklaşım",
+  "Projelendirme, tesis ve danışmanlık süreçlerini tek elde yönetme",
+  "Konya, Karaman, Aksaray, Niğde ve Kayseri hizmet ağı",
+  "Yatırım kararlarını ürün, altyapı ve işletme bütünlüğüyle ele alma",
 ];
 
 /**
@@ -19,8 +19,8 @@ export function WhyWawa() {
       <div className="section-shell grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
         <SectionHeading
           eyebrow="Neden Wawa Power?"
-          title="Yerel saha gücü ile mühendislik disiplinini aynı projede buluşturuyoruz"
-          description="Sadece ürün satmıyor, doğru kapasite, doğru saha kurgusu ve sürdürülebilir işletme modeliyle sonuç üretiyoruz."
+          title="Enerji altyapısı projelerinde sahaya yakın, uygulamaya dönük yaklaşım"
+          description="Sadece ürün sunmuyor; mühendislik kurgusu, saha gerçekleri ve işletme hedefleriyle uyumlu çözümler geliştiriyoruz."
         />
         <div className="grid gap-4 sm:grid-cols-2">
           {reasons.map((reason) => (

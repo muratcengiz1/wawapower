@@ -16,7 +16,7 @@ export const blogCategoryLabels: Record<BlogCategory, string> = {
 export const blogPosts: BlogPost[] = [
   {
     slug: "konyada-elektrikli-arac-sarj-agi-genisliyor",
-    title: "Konya'da Elektrikli Araç Şarj Ağı Genişliyor",
+    title: "Konya EV Şarj Ağı Genişliyor",
     excerpt:
       "Konya'daki yeni yatırım eğilimleri, ticari noktalar ve konut projelerinde büyüyen EV altyapısı üzerine kısa bir değerlendirme.",
     description:
@@ -29,7 +29,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ev-icin-dogru-sarj-unitesi-nasil-secilir",
-    title: "Ev İçin Doğru Şarj Ünitesi Nasıl Seçilir?",
+    title: "Ev İçin Şarj Ünitesi Seçimi",
     excerpt:
       "Konut tipi şarj istasyonu seçiminde güç, faz sayısı, güvenlik ve günlük kullanım senaryolarını nasıl dengelemelisiniz?",
     description:
@@ -55,7 +55,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ges-kurulumunda-dikkat-edilmesi-gerekenler",
-    title: "GES Kurulumunda Dikkat Edilmesi Gerekenler",
+    title: "GES Kurulumunda Kritik Noktalar",
     excerpt:
       "Fizibilite, izin süreçleri, saha koşulları ve uzun vadeli işletme maliyetleri açısından GES projelerinde öncelikler.",
     description:
@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "apartmanlarda-sarj-istasyonu-hukuki-surec",
-    title: "Apartmanlarda Şarj İstasyonu: Hukuki Süreç",
+    title: "Apartmanda Şarj: Hukuki Süreç",
     excerpt:
       "Kat malikleri kararı, ortak alan elektrik kullanımı ve ücretlendirme modeli gibi kritik hukuki başlıkları sade dille ele alıyoruz.",
     description:

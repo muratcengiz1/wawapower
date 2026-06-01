@@ -10,7 +10,7 @@ import {
   installationTimeline,
 } from "@/data/services";
 import { serviceAreas } from "@/data/site";
-import { createMetadata, getServiceSchema } from "@/lib/site";
+import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Şarj İstasyonu Kurulumu | Wawa Power — Konya",
@@ -34,6 +34,7 @@ export default function InstallationServicePage() {
           leadType: "sarj-kurulum",
         })}
       />
+      <JsonLd data={getFaqPageSchema(installationFaqs)} />
       <PageHero
         eyebrow="Hizmetler"
         title="Konya ve Çevre İllerde Profesyonel EV Şarj Kurulumu"

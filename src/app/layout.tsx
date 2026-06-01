@@ -47,20 +47,43 @@ const geistMono = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Wawa Power — Konya EV Şarj & GES Çözümleri",
+    default: "Wawa Power — Konya EV Şarj, GES & Elektrik Altyapısı",
     template: "%s | Wawa Power",
   },
-  description:
-    "Konya ve çevre illerde elektrikli araç şarj istasyonu kurulumu, GES danışmanlığı ve enerji ekipmanları. Ücretsiz keşif için hemen arayın.",
+  description: siteConfig.seoDescription,
   keywords: [
-    "konya şarj istasyonu",
-    "ev şarj ünitesi",
-    "ges danışmanlık konya",
-    "elektrikli araç şarj kurulum",
+    "konya ev şarj istasyonu",
+    "konya ges danışmanlık",
+    "scada yapım işleri konya",
+    "og ag elektrik şebekesi konya",
+    "enerji nakil hattı konya",
+    "elektrikli araç şarj istasyonları",
+    "yenilenebilir enerji santralleri",
   ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
+    title: "Wawa Power — Konya EV Şarj, GES & Elektrik Altyapısı",
+    description: siteConfig.seoDescription,
+    url: siteConfig.url,
+    siteName: siteConfig.name,
     locale: "tr_TR",
     type: "website",
+    images: [
+      {
+        url: "/images/og-wawa-power.svg",
+        width: 1200,
+        height: 630,
+        alt: "Wawa Power Konya enerji altyapısı çözümleri",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wawa Power — Konya EV Şarj, GES & Elektrik Altyapısı",
+    description: siteConfig.seoDescription,
+    images: ["/images/og-wawa-power.svg"],
   },
 };
 

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import type {
   BreadcrumbItem,
+  FaqItem,
   LeadType,
   Product,
   TransformerProduct,
@@ -69,21 +70,53 @@ export function createMetadata({
  * Returns the shared LocalBusiness schema used across the site.
  */
 export function getLocalBusinessSchema() {
+  const serviceAreas = siteConfig.provinces.map((province) => ({
+    "@type": "AdministrativeArea",
+    name: province,
+  }));
+
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": ["LocalBusiness", "ProfessionalService", "Electrician"],
     name: siteConfig.name,
     description: siteConfig.description,
     url: siteConfig.url,
     telephone: siteConfig.phoneRaw,
-    email: siteConfig.email,
-    image: absoluteUrl("/images/og-wawa-power.svg"),
+    email: siteConfig.emails,
+    image: absoluteUrl(siteConfig.logoPath),
+    logo: absoluteUrl(siteConfig.logoPath),
+    priceRange: "₺₺",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Konya",
-      addressCountry: "TR",
+      streetAddress: siteConfig.streetAddress,
+      addressLocality: siteConfig.addressLocality,
+      addressRegion: siteConfig.addressRegion,
+      addressCountry: siteConfig.addressCountry,
     },
-    areaServed: ["Konya", "Karaman", "Aksaray", "Niğde", "Kayseri"],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: siteConfig.phoneRaw,
+        email: siteConfig.email,
+        contactType: "sales",
+        areaServed: "TR",
+        availableLanguage: ["tr"],
+      },
+    ],
+    sameAs: [
+      "https://www.instagram.com/wawa.power/",
+      "https://tr.linkedin.com/company/wawa-power",
+    ],
+    areaServed: serviceAreas,
+    knowsAbout: [
+      "Elektrikli araç şarj istasyonu kurulumu",
+      "GES danışmanlık",
+      "SCADA yapım işleri",
+      "OG-AG elektrik şebekesi",
+      "Yeraltı elektrik tesisleri",
+      "Enerji nakil hatları",
+      "Transformatör projeleri",
+    ],
   };
 }
 
@@ -99,6 +132,24 @@ export function getBreadcrumbSchema(items: BreadcrumbItem[]) {
       position: index + 1,
       name: item.label,
       item: item.href ? absoluteUrl(item.href) : undefined,
+    })),
+  };
+}
+
+/**
+ * Creates FAQPage schema for service pages with visible FAQ content.
+ */
+export function getFaqPageSchema(items: FaqItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
     })),
   };
 }
@@ -171,6 +222,11 @@ export function getServiceSchema({
   path: string;
   leadType: LeadType;
 }) {
+  const serviceAreas = siteConfig.provinces.map((province) => ({
+    "@type": "AdministrativeArea",
+    name: province,
+  }));
+
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -179,9 +235,11 @@ export function getServiceSchema({
     provider: {
       "@type": "LocalBusiness",
       name: siteConfig.name,
-      areaServed: ["Konya", "Karaman", "Aksaray", "Niğde", "Kayseri"],
+      url: siteConfig.url,
+      telephone: siteConfig.phoneRaw,
+      areaServed: serviceAreas,
     },
-    areaServed: ["Konya", "Karaman", "Aksaray", "Niğde", "Kayseri"],
+    areaServed: serviceAreas,
     description,
     url: absoluteUrl(path),
   };
