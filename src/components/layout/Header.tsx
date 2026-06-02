@@ -119,7 +119,7 @@ export function Header() {
               {siteConfig.phoneDisplay}
             </a>
             <Link
-              href="/iletisim"
+              href="/teklif-sihirbazi"
               className={buttonVariants({
                 className:
                   "h-11 rounded-full bg-primary px-6 text-white shadow-lg shadow-primary/25 hover:bg-primary-700",
@@ -182,7 +182,7 @@ export function Header() {
                     onNavigate={() => setMobileOpen(false)}
                   />
                   <Link
-                    href="/iletisim"
+                    href="/teklif-sihirbazi"
                     onClick={() => setMobileOpen(false)}
                     className={buttonVariants({
                       className:

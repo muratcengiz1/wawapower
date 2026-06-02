@@ -12,6 +12,7 @@ import { absoluteUrl } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "/",
+    "/teklif-sihirbazi",
     "/hakkimizda",
     "/iletisim",
     "/blog",
