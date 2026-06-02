@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Info, SunMedium } from "lucide-react";
 
+import { trackEvent } from "@/lib/analytics";
 import { formatCurrency } from "@/lib/utils";
 
 const cityYieldFactors = {
@@ -174,6 +175,14 @@ export function SavingsCalculator() {
 
           <Link
             href="/iletisim"
+            onClick={() =>
+              trackEvent("ges_calculator_cta_click", {
+                city,
+                suggested_capacity_kwp: Number(suggestedCapacity.toFixed(1)),
+                payback_years: Number(paybackYears.toFixed(1)),
+                yearly_saving: Math.round(yearlySaving),
+              })
+            }
             className="mt-6 inline-flex h-12 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition hover:bg-primary-700"
           >
             Ücretsiz teknik fizibilite iste

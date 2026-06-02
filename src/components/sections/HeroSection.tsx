@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, ChevronRight, ShieldCheck, Zap } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
+import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
 /**
@@ -44,6 +45,12 @@ export function HeroSection() {
             <div className="flex flex-col gap-3 sm:flex-row">
               <Link
                 href="/hizmetler/sarj-istasyonu-kurulum"
+                onClick={() =>
+                  trackEvent("cta_click", {
+                    location: "home_hero",
+                    cta: "Ücretsiz Keşif İste",
+                  })
+                }
                 className={cn(
                   buttonVariants(),
                   "h-12 rounded-full bg-primary px-6 text-white shadow-lg shadow-primary/25 hover:bg-primary-700"
@@ -54,6 +61,12 @@ export function HeroSection() {
               </Link>
               <Link
                 href="/urunler/sarj-istasyonlari"
+                onClick={() =>
+                  trackEvent("cta_click", {
+                    location: "home_hero",
+                    cta: "Ürünleri İncele",
+                  })
+                }
                 className={cn(
                   buttonVariants({ variant: "outline" }),
                   "h-12 rounded-full border-white/20 bg-white/5 px-6 text-white hover:bg-white/10 hover:text-white"

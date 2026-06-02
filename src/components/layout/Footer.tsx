@@ -1,7 +1,10 @@
+"use client";
+
 import Link from "next/link";
 import { Mail, MapPin, Phone, Zap } from "lucide-react";
 
 import { footerGroups, siteConfig, socialLinks } from "@/data/site";
+import { trackEvent } from "@/lib/analytics";
 
 /**
  * Renders the site footer with quick navigation, contact details, and legal links.
@@ -33,7 +36,11 @@ export function Footer() {
               </div>
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
-                <a href={`tel:${siteConfig.phoneRaw}`} className="hover:text-white">
+                <a
+                  href={`tel:${siteConfig.phoneRaw}`}
+                  onClick={() => trackEvent("phone_click", { location: "footer" })}
+                  className="hover:text-white"
+                >
                   {siteConfig.phoneDisplay}
                 </a>
               </div>
@@ -41,7 +48,14 @@ export function Footer() {
                 <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
                 <div className="space-y-1">
                   {siteConfig.emails.map((email) => (
-                    <a key={email} href={`mailto:${email}`} className="block hover:text-white">
+                    <a
+                      key={email}
+                      href={`mailto:${email}`}
+                      onClick={() =>
+                        trackEvent("email_click", { location: "footer", email })
+                      }
+                      className="block hover:text-white"
+                    >
                       {email}
                     </a>
                   ))}

@@ -1,5 +1,6 @@
-import Link from "next/link";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
+
+import { TrackedLink } from "@/components/shared/TrackedLink";
 
 /**
  * Promotes the smart quote wizard on the homepage.
@@ -25,13 +26,15 @@ export function QuoteWizardSection() {
                 kadar birkaç soruyla size uygun ön paketi, keşif ihtiyacını ve sonraki
                 adımı gösteriyoruz.
               </p>
-              <Link
+              <TrackedLink
                 href="/teklif-sihirbazi"
+                eventName="cta_click"
+                eventParams={{ location: "home_quote_wizard", cta: "Teklif sihirbazını başlat" }}
                 className="mt-7 inline-flex h-12 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition hover:bg-primary-700"
               >
                 Teklif sihirbazını başlat
                 <ArrowRight className="ml-2 size-4" />
-              </Link>
+              </TrackedLink>
             </div>
 
             <div className="grid gap-3">

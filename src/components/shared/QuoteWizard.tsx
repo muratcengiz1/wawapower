@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -23,6 +23,7 @@ import {
   type QuoteProjectType,
 } from "@/data/quote-wizard";
 import { siteConfig } from "@/data/site";
+import { trackEvent } from "@/lib/analytics";
 import { formatCurrency } from "@/lib/utils";
 
 type Timeline = "hemen" | "1-3-ay" | "planlama";
@@ -72,6 +73,8 @@ const clampValue = (value: number, min: number, max: number) =>
  */
 export function QuoteWizard() {
   const [step, setStep] = useState(0);
+  const completedRef = useRef(false);
+  const initialProjectTypeRef = useRef<QuoteProjectType>("site-avm");
   const [projectType, setProjectType] = useState<QuoteProjectType>("site-avm");
   const [city, setCity] = useState("Konya");
   const [district, setDistrict] = useState("");
@@ -107,6 +110,7 @@ export function QuoteWizard() {
     lineLength,
     fieldScope,
   });
+  const resultRef = useRef(result);
 
   const whatsappUrl = `${siteConfig.whatsappUrl}?text=${encodeURIComponent(
     createWhatsappMessage({
@@ -127,6 +131,36 @@ export function QuoteWizard() {
       fieldScope,
     })
   )}`;
+
+  useEffect(() => {
+    resultRef.current = result;
+  }, [result]);
+
+  useEffect(() => {
+    trackEvent("quote_wizard_start", {
+      project_type: initialProjectTypeRef.current,
+    });
+  }, []);
+
+  useEffect(() => {
+    trackEvent("quote_wizard_step", {
+      step,
+      step_label: stepLabels[step],
+      project_type: projectType,
+      city,
+    });
+
+    if (step === 3 && !completedRef.current) {
+      const completedResult = resultRef.current;
+      completedRef.current = true;
+      trackEvent("quote_wizard_complete", {
+        project_type: projectType,
+        city,
+        package_title: completedResult.packageTitle,
+        service_label: completedResult.serviceLabel,
+      });
+    }
+  }, [city, projectType, step]);
 
   return (
     <section className="py-16 sm:py-20">
@@ -158,6 +192,11 @@ export function QuoteWizard() {
                   <ProjectTypeStep
                     projectType={projectType}
                     onSelect={(value) => {
+                      trackEvent("quote_wizard_step", {
+                        step: 0,
+                        step_label: "project_type_selected",
+                        project_type: value,
+                      });
                       setProjectType(value);
                       setStep(1);
                     }}
@@ -640,6 +679,13 @@ function ResultSummary({
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
+          onClick={() =>
+            trackEvent("quote_wizard_whatsapp_click", {
+              city,
+              package_title: result.packageTitle,
+              service_label: result.serviceLabel,
+            })
+          }
           className="inline-flex h-12 items-center justify-center rounded-full bg-accent px-6 text-sm font-semibold text-white shadow-lg shadow-accent/20 transition hover:bg-accent-600"
         >
           <MessageCircle className="mr-2 size-4" />
@@ -647,6 +693,13 @@ function ResultSummary({
         </a>
         <Link
           href="/iletisim"
+          onClick={() =>
+            trackEvent("cta_click", {
+              location: "quote_wizard_result",
+              cta: "Teklif formuna geç",
+              service_label: result.serviceLabel,
+            })
+          }
           className="inline-flex h-12 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:bg-primary-700"
         >
           Teklif formuna geç
@@ -654,6 +707,13 @@ function ResultSummary({
         </Link>
         <Link
           href={result.servicePath}
+          onClick={() =>
+            trackEvent("cta_click", {
+              location: "quote_wizard_result",
+              cta: "Hizmeti incele",
+              service_label: result.serviceLabel,
+            })
+          }
           className="inline-flex h-12 items-center justify-center rounded-full border border-slate-200 px-6 text-sm font-semibold text-secondary transition hover:border-primary/30 hover:text-primary"
         >
           Hizmeti incele

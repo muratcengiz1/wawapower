@@ -1,6 +1,7 @@
-import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
 
+import { TrackedAnchor } from "@/components/shared/TrackedAnchor";
+import { TrackedLink } from "@/components/shared/TrackedLink";
 import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
@@ -27,8 +28,10 @@ export function ContactBannerSection() {
               </p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <a
+              <TrackedAnchor
                 href={`tel:${siteConfig.phoneRaw}`}
+                eventName="phone_click"
+                eventParams={{ location: "home_contact_banner" }}
                 className={cn(
                   buttonVariants(),
                   "h-12 rounded-full bg-white px-6 text-primary hover:bg-white/90"
@@ -36,9 +39,11 @@ export function ContactBannerSection() {
               >
                 <Phone className="mr-2 size-4" />
                 Şimdi Ara
-              </a>
-              <Link
+              </TrackedAnchor>
+              <TrackedLink
                 href="/iletisim"
+                eventName="cta_click"
+                eventParams={{ location: "home_contact_banner", cta: "Form Doldur" }}
                 className={cn(
                   buttonVariants({ variant: "outline" }),
                   "h-12 rounded-full border-white/30 bg-transparent px-6 text-white hover:bg-white/10 hover:text-white"
@@ -46,7 +51,7 @@ export function ContactBannerSection() {
               >
                 Form Doldur
                 <ArrowRight className="ml-2 size-4" />
-              </Link>
+              </TrackedLink>
             </div>
           </div>
         </div>

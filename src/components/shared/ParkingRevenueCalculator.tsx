@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Calculator, Info } from "lucide-react";
 
+import { trackEvent } from "@/lib/analytics";
 import { formatCurrency } from "@/lib/utils";
 
 const clampValue = (value: number, min: number, max: number) =>
@@ -143,6 +144,14 @@ export function ParkingRevenueCalculator() {
 
           <Link
             href="/iletisim"
+            onClick={() =>
+              trackEvent("parking_revenue_cta_click", {
+                parking_capacity: parkingCapacity,
+                daily_sessions: dailySessions,
+                monthly_sessions: monthlySessions,
+                net_revenue: Math.round(netRevenue),
+              })
+            }
             className="mt-6 inline-flex h-12 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition hover:bg-primary-700"
           >
             Bu senaryo için teklif iste

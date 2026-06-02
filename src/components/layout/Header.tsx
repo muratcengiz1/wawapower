@@ -21,6 +21,7 @@ import {
   serviceNavigationGroups,
   siteConfig,
 } from "@/data/site";
+import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
 /**
@@ -110,6 +111,7 @@ export function Header() {
           <div className="hidden items-center gap-3 lg:flex">
             <a
               href={`tel:${siteConfig.phoneRaw}`}
+              onClick={() => trackEvent("phone_click", { location: "header" })}
               className={cn(
                 "flex items-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition hover:text-primary",
                 solidHeader ? "text-secondary" : "text-white/75"
@@ -120,6 +122,7 @@ export function Header() {
             </a>
             <Link
               href="/teklif-sihirbazi"
+              onClick={() => trackEvent("cta_click", { location: "header", cta: "Teklif İste" })}
               className={buttonVariants({
                 className:
                   "h-11 rounded-full bg-primary px-6 text-white shadow-lg shadow-primary/25 hover:bg-primary-700",
@@ -132,6 +135,7 @@ export function Header() {
           <div className="flex items-center gap-2 lg:hidden">
             <a
               href={siteConfig.whatsappUrl}
+              onClick={() => trackEvent("whatsapp_click", { location: "mobile_header" })}
               className="flex size-11 items-center justify-center rounded-full bg-accent text-white shadow-lg shadow-accent/20"
               aria-label="WhatsApp ile iletişime geçin"
             >
@@ -183,7 +187,13 @@ export function Header() {
                   />
                   <Link
                     href="/teklif-sihirbazi"
-                    onClick={() => setMobileOpen(false)}
+                    onClick={() => {
+                      trackEvent("cta_click", {
+                        location: "mobile_sheet",
+                        cta: "Teklif İste",
+                      });
+                      setMobileOpen(false);
+                    }}
                     className={buttonVariants({
                       className:
                         "h-12 rounded-full bg-primary text-white shadow-lg shadow-primary/20 hover:bg-primary-700",

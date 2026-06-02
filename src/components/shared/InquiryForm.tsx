@@ -4,6 +4,7 @@ import { useEffect, useState, useTransition } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 
+import { trackEvent } from "@/lib/analytics";
 import type { ContactFormValues } from "@/lib/schemas";
 import { contactFormSchema } from "@/lib/schemas";
 import { cn } from "@/lib/utils";
@@ -147,6 +148,11 @@ export function InquiryForm({
 
         setStatus("success");
         setFeedback(payload.message);
+        trackEvent("lead_form_submit_success", {
+          service_type: values.hizmetTuru,
+          city: values.sehir,
+          product_name: productName,
+        });
         reset({
           adSoyad: "",
           telefon: "",
@@ -164,6 +170,13 @@ export function InquiryForm({
         });
       } catch (error) {
         setStatus("error");
+        trackEvent("lead_form_submit_error", {
+          service_type: activeServiceType,
+          error_message:
+            error instanceof Error
+              ? error.message.slice(0, 120)
+              : "Beklenmeyen form hatası",
+        });
         setFeedback(
           error instanceof Error
             ? error.message

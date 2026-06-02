@@ -3,6 +3,10 @@
 import { useEffect, useState } from "react";
 
 import { buttonVariants } from "@/components/ui/button";
+import {
+  COOKIE_CONSENT_EVENT,
+  COOKIE_CONSENT_STORAGE_KEY,
+} from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
 /**
@@ -14,7 +18,7 @@ export function CookieBanner() {
   const [analytics, setAnalytics] = useState(true);
 
   useEffect(() => {
-    const consent = window.localStorage.getItem("wawa-cookie-consent");
+    const consent = window.localStorage.getItem(COOKIE_CONSENT_STORAGE_KEY);
     setMounted(true);
     setVisible(!consent);
   }, []);
@@ -24,14 +28,14 @@ export function CookieBanner() {
   }
 
   const saveConsent = (analyticsEnabled: boolean) => {
-    window.localStorage.setItem(
-      "wawa-cookie-consent",
-      JSON.stringify({
-        required: true,
-        analytics: analyticsEnabled,
-        savedAt: new Date().toISOString(),
-      })
-    );
+    const consent = {
+      required: true,
+      analytics: analyticsEnabled,
+      savedAt: new Date().toISOString(),
+    };
+
+    window.localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, JSON.stringify(consent));
+    window.dispatchEvent(new CustomEvent(COOKIE_CONSENT_EVENT, { detail: consent }));
     setVisible(false);
   };
 

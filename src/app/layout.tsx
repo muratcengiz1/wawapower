@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { CookieBanner } from "@/components/shared/CookieBanner";
+import { GoogleAnalytics } from "@/components/shared/GoogleAnalytics";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { siteConfig } from "@/data/site";
 import { getLocalBusinessSchema } from "@/lib/site";
@@ -104,6 +105,7 @@ export default function RootLayout({
           <main className="flex-1 pt-16 lg:pt-20">{children}</main>
           <Footer />
         </div>
+        <GoogleAnalytics />
         <CookieBanner />
       </body>
     </html>

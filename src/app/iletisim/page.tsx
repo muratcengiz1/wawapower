@@ -1,6 +1,7 @@
 import { ExternalLink, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { InquiryForm } from "@/components/shared/InquiryForm";
+import { TrackedAnchor } from "@/components/shared/TrackedAnchor";
 import { siteConfig, socialLinks } from "@/data/site";
 import { createMetadata } from "@/lib/site";
 
@@ -38,23 +39,38 @@ export default function ContactPage() {
             <div className="mt-6 space-y-4 text-sm text-slate-700">
               <div className="flex items-start gap-3">
                 <Phone className="mt-1 size-5 shrink-0 text-primary" />
-                <a href={`tel:${siteConfig.phoneRaw}`} className="hover:text-primary">
+                <TrackedAnchor
+                  href={`tel:${siteConfig.phoneRaw}`}
+                  eventName="phone_click"
+                  eventParams={{ location: "contact_page" }}
+                  className="hover:text-primary"
+                >
                   {siteConfig.phoneDisplay}
-                </a>
+                </TrackedAnchor>
               </div>
               {siteConfig.emails.map((email) => (
                 <div key={email} className="flex items-start gap-3">
                   <Mail className="mt-1 size-5 shrink-0 text-primary" />
-                  <a href={`mailto:${email}`} className="hover:text-primary">
+                  <TrackedAnchor
+                    href={`mailto:${email}`}
+                    eventName="email_click"
+                    eventParams={{ location: "contact_page", email }}
+                    className="hover:text-primary"
+                  >
                     {email}
-                  </a>
+                  </TrackedAnchor>
                 </div>
               ))}
               <div className="flex items-start gap-3">
                 <MessageCircle className="mt-1 size-5 shrink-0 text-primary" />
-                <a href={siteConfig.whatsappUrl} className="hover:text-primary">
+                <TrackedAnchor
+                  href={siteConfig.whatsappUrl}
+                  eventName="whatsapp_click"
+                  eventParams={{ location: "contact_page" }}
+                  className="hover:text-primary"
+                >
                   WhatsApp ile yazın
-                </a>
+                </TrackedAnchor>
               </div>
               <div className="flex items-start gap-3">
                 <MapPin className="mt-1 size-5 shrink-0 text-primary" />

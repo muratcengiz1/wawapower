@@ -23,6 +23,8 @@ const connectSrc = [
   "connect-src 'self'",
   isDev ? "ws://localhost:* ws://127.0.0.1:*" : "",
   "https://www.google-analytics.com",
+  "https://region1.google-analytics.com",
+  "https://stats.g.doubleclick.net",
   "https://vitals.vercel-insights.com",
   "https://www.google.com",
 ]
