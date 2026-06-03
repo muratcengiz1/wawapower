@@ -2,7 +2,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Çerez Politikası | Wawa Power — Konya",
+  title: "Çerez Politikası | Wawa Power",
   description:
     "Wawa Power çerez politikası, zorunlu ve analitik çerez kategorileri ile kullanıcı tercihleri hakkında bilgi verir.",
   path: "/cerez-politikasi",

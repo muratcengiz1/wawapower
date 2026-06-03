@@ -70,11 +70,6 @@ export function createMetadata({
  * Returns the shared LocalBusiness schema used across the site.
  */
 export function getLocalBusinessSchema() {
-  const serviceAreas = siteConfig.provinces.map((province) => ({
-    "@type": "AdministrativeArea",
-    name: province,
-  }));
-
   return {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "ProfessionalService", "Electrician"],
@@ -107,7 +102,7 @@ export function getLocalBusinessSchema() {
       "https://www.instagram.com/wawa.power/",
       "https://tr.linkedin.com/company/wawa-power",
     ],
-    areaServed: serviceAreas,
+    areaServed: { "@type": "Country", name: "Turkey" },
     knowsAbout: [
       "Elektrikli araç şarj istasyonu kurulumu",
       "GES danışmanlık",
@@ -222,10 +217,7 @@ export function getServiceSchema({
   path: string;
   leadType: LeadType;
 }) {
-  const serviceAreas = siteConfig.provinces.map((province) => ({
-    "@type": "AdministrativeArea",
-    name: province,
-  }));
+  const nationalArea = { "@type": "Country", name: "Turkey" };
 
   return {
     "@context": "https://schema.org",
@@ -237,9 +229,9 @@ export function getServiceSchema({
       name: siteConfig.name,
       url: siteConfig.url,
       telephone: siteConfig.phoneRaw,
-      areaServed: serviceAreas,
+      areaServed: nationalArea,
     },
-    areaServed: serviceAreas,
+    areaServed: nationalArea,
     description,
     url: absoluteUrl(path),
   };

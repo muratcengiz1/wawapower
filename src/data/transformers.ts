@@ -34,7 +34,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: true,
     description:
       "Orta gerilimden alçak gerilime güvenli enerji dönüşümü sağlayan saha tipi dağıtım trafosu.",
-    meta_title: "Elektra 630 kVA Dağıtım Trafosu | Wawa Power — Konya",
+    meta_title: "Elektra 630 kVA Dağıtım Trafosu | Wawa Power",
     meta_description:
       "Elektra 630 kVA dağıtım trafosu ile ticari tesis ve altyapı projelerinde güvenilir enerji dağıtımı sağlayın.",
   },
@@ -60,7 +60,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: true,
     description:
       "Fabrika ve üretim tesislerinde güvenilir dağıtım altyapısı için tercih edilen kompakt çözüm.",
-    meta_title: "Astor 1000 kVA Dağıtım Trafosu | Wawa Power — Konya",
+    meta_title: "Astor 1000 kVA Dağıtım Trafosu | Wawa Power",
     meta_description:
       "Astor 1000 kVA dağıtım trafosu ile endüstriyel tesislerde verimli enerji dağıtımı kurun. Teklif alın.",
   },
@@ -86,7 +86,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: false,
     description:
       "Yoğun enerji ihtiyacı olan tesisler ve hızlı büyüyen kampüs yapıları için güçlü dağıtım çözümü.",
-    meta_title: "Beta 1600 kVA Dağıtım Trafosu | Wawa Power — Konya",
+    meta_title: "Beta 1600 kVA Dağıtım Trafosu | Wawa Power",
     meta_description:
       "Beta 1600 kVA dağıtım trafosu ile ağır hizmet enerji altyapılarını güvenle yönetin. Wawa Power ile iletişime geçin.",
   },
@@ -112,7 +112,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: true,
     description:
       "Büyük ölçekli enerji projeleri ve üretim tesislerinde güvenilir gerilim dönüşümü sağlayan güç trafosu.",
-    meta_title: "Teknotrans 2500 kVA Güç Trafosu | Wawa Power — Konya",
+    meta_title: "Teknotrans 2500 kVA Güç Trafosu | Wawa Power",
     meta_description:
       "Teknotrans 2500 kVA güç trafosu ile yüksek gerilim projelerinde güçlü ve güvenli altyapı çözümü kurun.",
   },
@@ -138,7 +138,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: true,
     description:
       "GES, sanayi ve özel enerji yatırımlarında yüksek güç gereksinimlerini karşılayan çözüm.",
-    meta_title: "Astor 5000 kVA Güç Trafosu | Wawa Power — Konya",
+    meta_title: "Astor 5000 kVA Güç Trafosu | Wawa Power",
     meta_description:
       "Astor 5000 kVA güç trafosu ile yüksek güçlü enerji yatırımlarında verimli dönüşüm sağlayın. Teklif isteyin.",
   },
@@ -164,7 +164,7 @@ export const transformers: TransformerProduct[] = [
     in_stock: false,
     description:
       "Büyük sanayi ve enerji üretim tesislerinin kritik omurgasında kullanılan yüksek kapasiteli güç trafosu.",
-    meta_title: "Elektra 10000 kVA Güç Trafosu | Wawa Power — Konya",
+    meta_title: "Elektra 10000 kVA Güç Trafosu | Wawa Power",
     meta_description:
       "Elektra 10000 kVA güç trafosu ile yüksek ölçekli enerji projeleri için güvenilir şebeke altyapısı planlayın.",
   },

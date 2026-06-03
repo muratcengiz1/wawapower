@@ -32,7 +32,7 @@ export function generateMetadata({ params }: PageProps) {
 
   if (!product) {
     return createMetadata({
-      title: "Ürün Bulunamadı | Wawa Power — Konya",
+      title: "Ürün Bulunamadı | Wawa Power",
       description: "Talep ettiğiniz transformatör sayfası bulunamadı.",
       path: "/urunler/transformatorler",
     });

@@ -2,7 +2,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Gizlilik Politikası | Wawa Power — Konya",
+  title: "Gizlilik Politikası | Wawa Power",
   description:
     "Wawa Power gizlilik politikası, KVKK kapsamında veri işleme amaçları ve kullanıcı hakları hakkında bilgilendirme metni.",
   path: "/gizlilik-politikasi",

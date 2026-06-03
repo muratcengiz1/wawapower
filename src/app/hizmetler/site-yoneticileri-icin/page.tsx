@@ -13,7 +13,7 @@ import {
 import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Site Yöneticileri İçin Şarj Çözümleri | Wawa Power — Konya",
+  title: "Site Yöneticileri İçin Şarj Çözümleri | Wawa Power",
   description:
     "Apartman, site ve AVM yönetimleri için gelir odaklı, raporlanabilir EV şarj altyapısı çözümleri alın.",
   path: "/hizmetler/site-yoneticileri-icin",

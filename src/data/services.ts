@@ -7,7 +7,7 @@ export const serviceSummaries = [
   {
     title: "Şarj İstasyonu Kurulumu",
     description:
-      "Konya ve çevre illerde keşiften devreye almaya kadar uçtan uca EV şarj kurulumu yapıyoruz.",
+      "Türkiye genelinde keşiften devreye almaya kadar uçtan uca EV şarj kurulumu yapıyoruz.",
     href: "/hizmetler/sarj-istasyonu-kurulum",
     accent: "primary",
   },
@@ -102,9 +102,9 @@ export const installationFaqs: FaqItem[] = [
       "Ürüne göre değişmekle birlikte düzenli bakım planı, uzaktan izleme ve üretici garanti süreçlerini tek kanaldan yürütüyoruz.",
   },
   {
-    question: "Konya dışına kurulum yapıyor musunuz?",
+    question: "Farklı şehirlerde de kurulum yapıyor musunuz?",
     answer:
-      "Evet. Karaman, Aksaray, Niğde ve Kayseri başta olmak üzere çevre illerde de keşif ve kurulum hizmeti veriyoruz.",
+      "Evet. Türkiye genelinde keşif ve kurulum hizmeti veriyoruz. Lokasyonunuzu formu doldurararak ya da telefon ile bildirin, saha planlamasını birlikte yapalım.",
   },
   {
     question: "Ödeme şekilleri neler?",

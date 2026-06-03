@@ -29,11 +29,11 @@ export function HeroSection() {
           <div className="animate-slide-up space-y-8">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-white/80">
               <Zap className="size-4 text-primary" />
-              Konya&apos;nın Enerji Altyapısı Uzmanı
+              Türkiye&apos;nin Enerji Altyapısı Uzmanı
             </span>
             <div className="space-y-5">
               <h1 className="text-balance text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-                Konya&apos;nın Enerji Altyapısı Uzmanı
+                Türkiye&apos;nin Enerji Altyapısı Uzmanı
               </h1>
               <p className="max-w-2xl text-balance text-lg leading-8 text-white/74">
                 Elektrikli Araç Şarj İstasyonları, Yenilenebilir Enerji Santralleri,
@@ -78,7 +78,7 @@ export function HeroSection() {
             </div>
             <div className="grid gap-3 sm:grid-cols-3">
               {[
-                "Konya merkezli saha ve proje ekibi",
+                "Türkiye geneli saha ve proje ekibi",
                 "SCADA, OG-AG ve enerji altyapısı odaklı çözüm",
                 "Projelendirme, tesis ve danışmanlık tek noktada",
               ].map((item) => (

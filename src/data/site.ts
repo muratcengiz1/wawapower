@@ -11,7 +11,7 @@ export const siteConfig = {
   description:
     "Elektrikli Araç Şarj İstasyonları, Yenilenebilir Enerji Santralleri, SCADA Yapım İşleri, OG-AG Elektrik Şebekesi, Yeraltı Tesisleri ve Enerji Nakil Hatlarının projelendirilmesi, tesis edilmesi ve danışmanlığı üzerine faaliyet göstermektedir.",
   seoDescription:
-    "Konya merkezli Wawa Power; EV şarj istasyonu kurulumu, GES danışmanlığı, SCADA, OG-AG şebeke ve enerji nakil hattı projeleri sunar.",
+    "Wawa Power; EV şarj istasyonu kurulumu, GES danışmanlığı, SCADA, OG-AG şebeke ve enerji nakil hattı projelerinde Türkiye genelinde hizmet sunar.",
   phoneDisplay: "+90 533 499 81 50",
   phoneRaw: "+905334998150",
   whatsappUrl: "https://wa.me/905334998150",
@@ -26,7 +26,7 @@ export const siteConfig = {
   addressRegion: "Konya",
   addressCountry: "TR",
   logoPath: "/images/logo-wawapower.svg",
-  provinces: ["Konya", "Karaman", "Aksaray", "Niğde", "Kayseri"],
+  provinces: ["Türkiye"],
 };
 
 /**
@@ -138,38 +138,14 @@ export const footerGroups = [
 ];
 
 /**
- * Provinces served by the field team.
+ * National coverage entry used where service area data is consumed.
  */
 export const serviceAreas: ServiceArea[] = [
   {
-    il: "Konya",
+    il: "Türkiye Geneli",
     oncelikli: true,
     aciklama:
-      "Merkez ofis, keşif ve saha koordinasyonu ile aynı gün planlama esnekliği.",
-  },
-  {
-    il: "Karaman",
-    oncelikli: true,
-    aciklama:
-      "Şarj altyapısı, enerji danışmanlığı ve OG-AG proje desteği için aktif saha erişimi.",
-  },
-  {
-    il: "Aksaray",
-    oncelikli: true,
-    aciklama:
-      "Kurulum, bakım ve projelendirme süreçlerinde hızlı erişim sağlanan hizmet bölgesi.",
-  },
-  {
-    il: "Niğde",
-    oncelikli: false,
-    aciklama:
-      "GES fizibilite, enerji nakil hattı ve saha uygulama projelerinde hizmet verilmektedir.",
-  },
-  {
-    il: "Kayseri",
-    oncelikli: false,
-    aciklama:
-      "Kurumsal enerji altyapısı, trafo ve şebeke projeleri için proje bazlı destek sunulmaktadır.",
+      "EV şarj kurulumu, GES danışmanlığı, SCADA, OG-AG şebeke ve enerji nakil hattı projelerinde Türkiye genelinde keşif, projelendirme ve saha desteği sunuyoruz.",
   },
 ];
 
@@ -178,7 +154,7 @@ export const serviceAreas: ServiceArea[] = [
  */
 export const referenceStats: StatItem[] = [
   { value: "50+", label: "Tamamlanan Kurulum" },
-  { value: "5 İl", label: "Aktif Hizmet Ağı" },
+  { value: "TR", label: "Türkiye Geneli Hizmet" },
   { value: "3 MW+", label: "GES Kapasitesi" },
   { value: "7/24", label: "Teknik Destek" },
 ];

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Hakkımızda | Wawa Power — Konya",
+  title: "Hakkımızda | Wawa Power",
   description:
     "Wawa Power'ın enerji danışmanlık, mühendislik ve saha uygulama yaklaşımını keşfedin.",
   path: "/hakkimizda",
@@ -29,7 +29,7 @@ export default function AboutPage() {
               ve danışmanlığı üzerine faaliyet göstermektedir.
             </p>
             <p className="text-base leading-8 text-slate-600">
-              Konya merkezli yapımızla proje geliştirme, sahada uygulama ve teknik
+              Türkiye genelinde proje geliştirme, sahada uygulama ve teknik
               danışmanlık süreçlerini aynı çatı altında birleştiriyor; yatırımın ilk
               kararından devreye alma aşamasına kadar bütüncül destek sunuyoruz.
             </p>
@@ -59,8 +59,8 @@ export default function AboutPage() {
           <article className="panel p-6 sm:p-8">
             <h2 className="text-3xl font-semibold">Vizyon</h2>
             <p className="mt-4 text-sm leading-8 text-slate-600">
-              Konya merkezli güçlü bir mühendislik markası olarak EV şarj, yenilenebilir
-              enerji, SCADA ve enerji şebekesi projelerinde bölgesel ölçekte referans
+              Türkiye genelinde güçlü bir mühendislik markası olarak EV şarj, yenilenebilir
+              enerji, SCADA ve enerji şebekesi projelerinde ulusal ölçekte referans
               üreten çözüm ortağı olmak.
             </p>
           </article>
@@ -118,11 +118,11 @@ export default function AboutPage() {
             </ul>
           </article>
           <article className="panel p-6 sm:p-8">
-            <h2 className="text-3xl font-semibold">Konya&apos;ya bağlılık</h2>
+            <h2 className="text-3xl font-semibold">Saha gücü</h2>
             <p className="mt-4 text-sm leading-8 text-slate-600">
-              Yerel saha organizasyonumuz sayesinde keşif, kurulum ve teknik koordinasyon
-              süreçlerini daha kısa sürede planlıyor; Konya merkezli hizmet anlayışımızı
-              çevre illere aynı kalite standardıyla taşıyoruz.
+              Güçlü saha organizasyonumuz sayesinde keşif, kurulum ve teknik koordinasyon
+              süreçlerini hızla planlıyor; Türkiye genelinde aynı kalite standardıyla
+              hizmet sunuyoruz.
             </p>
           </article>
         </div>

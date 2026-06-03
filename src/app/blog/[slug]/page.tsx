@@ -23,14 +23,14 @@ export function generateMetadata({ params }: PageProps) {
 
   if (!post) {
     return createMetadata({
-      title: "Yazı Bulunamadı | Wawa Power — Konya",
+      title: "Yazı Bulunamadı | Wawa Power",
       description: "Talep ettiğiniz blog içeriği bulunamadı.",
       path: "/blog",
     });
   }
 
   return createMetadata({
-    title: `${post.title} | Wawa Power — Konya`,
+    title: `${post.title} | Wawa Power`,
     description: post.description,
     path: `/blog/${post.slug}`,
   });

@@ -4,7 +4,7 @@ import { blogPosts } from "@/data/blog";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Blog | Wawa Power — Konya",
+  title: "Blog | Wawa Power",
   description:
     "EV şarj, GES ve enerji altyapısı üzerine teknik rehberler, haberler ve yatırım notlarını okuyun.",
   path: "/blog",

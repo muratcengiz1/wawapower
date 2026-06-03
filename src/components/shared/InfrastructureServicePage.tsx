@@ -6,7 +6,6 @@ import { InquiryForm } from "@/components/shared/InquiryForm";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { PageHero } from "@/components/shared/PageHero";
 import type { InfrastructureServiceContent } from "@/data/infrastructure-services";
-import { serviceAreas } from "@/data/site";
 import {
   getBreadcrumbSchema,
   getFaqPageSchema,
@@ -63,20 +62,15 @@ export function InfrastructureServicePage({
             </article>
 
             <aside className="panel p-6 sm:p-8">
-              <span className="eyebrow">Hizmet Alanı</span>
+              <span className="eyebrow">Hizmet Kapsamı</span>
               <div className="mt-4 flex flex-wrap gap-2">
-                {serviceAreas.map((area) => (
-                  <span
-                    key={area.il}
-                    className="rounded-full bg-secondary/10 px-3 py-1 text-sm font-semibold text-secondary"
-                  >
-                    {area.il}
-                  </span>
-                ))}
+                <span className="rounded-full bg-secondary/10 px-3 py-1 text-sm font-semibold text-secondary">
+                  Türkiye Geneli
+                </span>
               </div>
               <p className="mt-5 text-sm leading-7 text-slate-600">
-                Konya merkezli ekip yapısıyla çevre illerde keşif, projelendirme,
-                kurulum ve devreye alma süreçleri proje bazlı planlanır.
+                Türkiye genelinde keşif, projelendirme, kurulum ve devreye alma
+                süreçleri proje bazlı planlanır.
               </p>
             </aside>
           </section>

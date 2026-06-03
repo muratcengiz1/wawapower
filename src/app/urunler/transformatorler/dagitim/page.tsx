@@ -4,7 +4,7 @@ import { getTransformersByCategory } from "@/data/transformers";
 import { createMetadata, getBreadcrumbSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Dağıtım Trafoları | Wawa Power — Konya",
+  title: "Dağıtım Trafoları | Wawa Power",
   description:
     "Endüstriyel tesisler, kampüsler ve saha dağıtım altyapıları için dağıtım trafolarını inceleyin.",
   path: "/urunler/transformatorler/dagitim",

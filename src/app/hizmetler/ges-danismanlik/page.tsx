@@ -8,9 +8,9 @@ import { gesFaqs, gesProcess } from "@/data/services";
 import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "GES Danışmanlık | Wawa Power — Konya",
+  title: "GES Danışmanlık | Wawa Power",
   description:
-    "Konya ve çevre illerde GES fizibilite, mühendislik, lisans ve EPC süreçlerinde uçtan uca danışmanlık alın.",
+    "Türkiye genelinde GES fizibilite, mühendislik, lisans ve EPC süreçlerinde uçtan uca danışmanlık alın.",
   path: "/hizmetler/ges-danismanlik",
 });
 

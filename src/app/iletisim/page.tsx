@@ -6,7 +6,7 @@ import { siteConfig, socialLinks } from "@/data/site";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "İletişim | Wawa Power — Konya",
+  title: "İletişim | Wawa Power",
   description:
     "Wawa Power ile iletişime geçin. Şarj istasyonu kurulumu, enerji altyapısı, SCADA ve mühendislik talepleriniz için form doldurun.",
   path: "/iletisim",

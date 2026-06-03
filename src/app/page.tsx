@@ -3,7 +3,6 @@ import { FeaturedProductsSection } from "@/components/sections/FeaturedProductsS
 import { HeroSection } from "@/components/sections/HeroSection";
 import { LatestPostsSection } from "@/components/sections/LatestPostsSection";
 import { ReferenceBanner } from "@/components/sections/ReferenceBanner";
-import { ServiceAreaSection } from "@/components/sections/ServiceAreaSection";
 import { ServicesOverview } from "@/components/sections/ServicesOverview";
 import { WhyWawa } from "@/components/sections/WhyWawa";
 
@@ -14,7 +13,6 @@ export default function HomePage() {
       <ServicesOverview />
       <WhyWawa />
       <FeaturedProductsSection />
-      <ServiceAreaSection />
       <ReferenceBanner />
       <LatestPostsSection />
       <ContactBannerSection />

@@ -4,7 +4,7 @@ import { getProductsByCategory } from "@/data/products";
 import { createMetadata, getBreadcrumbSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "DC Bireysel Şarj İstasyonları | Wawa Power — Konya",
+  title: "DC Bireysel Şarj İstasyonları | Wawa Power",
   description:
     "Premium konut ve özel garaj uygulamaları için DC hızlı şarj istasyonlarını inceleyin.",
   path: "/urunler/sarj-istasyonlari/bireysel-dc",

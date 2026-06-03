@@ -228,7 +228,7 @@ export function InquiryForm({
             <input
               type="text"
               className="input-shell"
-              placeholder="Konya / Selçuklu"
+              placeholder="İl / İlçe"
               {...register("sehir")}
             />
           </Field>

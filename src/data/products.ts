@@ -37,9 +37,9 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Ev kullanımı için geliştirilen kompakt AC şarj istasyonu. Tek fazlı altyapılarda güvenli ve kararlı şarj sunar.",
-    meta_title: "BENY HomeBox 7.4 kW | Wawa Power — Konya",
+    meta_title: "BENY HomeBox 7.4 kW | Wawa Power",
     meta_description:
-      "BENY HomeBox 7.4 kW ev tipi AC şarj istasyonu. Konya kurulum, keşif ve fiyat desteği için Wawa Power ile iletişime geçin.",
+      "BENY HomeBox 7.4 kW ev tipi AC şarj istasyonu. Teklif ve kurulum bilgisi için Wawa Power ile iletişime geçin.",
   },
   {
     id: "bac-002",
@@ -63,9 +63,9 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Üç fazlı konutlar için verimli şarj deneyimi sağlayan 11 kW duvar tipi çözüm.",
-    meta_title: "Umay Tech Residence 11 kW | Wawa Power — Konya",
+    meta_title: "Umay Tech Residence 11 kW | Wawa Power",
     meta_description:
-      "Umay Tech Residence 11 kW AC şarj ünitesi ile evinizde hızlı ve güvenli şarj altyapısı kurun. Konya keşif desteği alın.",
+      "Umay Tech Residence 11 kW AC şarj ünitesi ile evinizde hızlı ve güvenli şarj altyapısı kurun. Keşif ve kurulum desteği için iletişime geçin.",
   },
   {
     id: "bac-003",
@@ -89,9 +89,9 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Yüksek hızlı ev tipi AC şarj çözümü. Villa, müstakil konut ve küçük filo uygulamaları için idealdir.",
-    meta_title: "PİWİN SmartWall 22 kW | Wawa Power — Konya",
+    meta_title: "PİWİN SmartWall 22 kW | Wawa Power",
     meta_description:
-      "PİWİN SmartWall 22 kW ile evinizde yüksek kapasiteli AC şarj altyapısı kurun. Konya kurulum ve fiyat desteği Wawa Power’da.",
+      "PİWİN SmartWall 22 kW ile evinizde yüksek kapasiteli AC şarj altyapısı kurun. Teklif ve kurulum bilgisi için Wawa Power ile iletişime geçin.",
   },
   {
     id: "bdc-001",
@@ -114,7 +114,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Kısa sürede yüksek menzil ihtiyacı olan kullanıcılar için kompakt DC çözüm.",
-    meta_title: "BENY HomeFast 30 kW | Wawa Power — Konya",
+    meta_title: "BENY HomeFast 30 kW | Wawa Power",
     meta_description:
       "BENY HomeFast 30 kW DC hızlı şarj ünitesi ile konut projelerinde yüksek hızlı şarj altyapısı kurun. Teklif isteyin.",
   },
@@ -139,9 +139,9 @@ export const products: Product[] = [
     in_stock: false,
     description:
       "Premium konut ve özel garaj projeleri için yüksek performanslı DC hızlı şarj istasyonu.",
-    meta_title: "PİWİN QuickDC 30 kW | Wawa Power — Konya",
+    meta_title: "PİWİN QuickDC 30 kW | Wawa Power",
     meta_description:
-      "PİWİN QuickDC 30 kW DC şarj çözümü ile hızlı dolum altyapısı kurun. Konya ve çevre illerde keşif için bize ulaşın.",
+      "PİWİN QuickDC 30 kW DC şarj çözümü ile hızlı dolum altyapısı kurun. Teklif ve keşif için Wawa Power ile iletişime geçin.",
   },
   {
     id: "tac-001",
@@ -165,7 +165,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "İşyeri otoparklarında çalışanlar ve ziyaretçiler için güvenilir ticari AC şarj ünitesi.",
-    meta_title: "BENY Business AC 11 kW | Wawa Power — Konya",
+    meta_title: "BENY Business AC 11 kW | Wawa Power",
     meta_description:
       "BENY Business AC 11 kW ile işyeri ve ofis projeleri için ticari şarj altyapısı kurun. Wawa Power’dan teklif alın.",
   },
@@ -190,9 +190,9 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Ofis, restoran ve butik otel otoparklarında iki aracı eş zamanlı şarj edebilen çözüm.",
-    meta_title: "Umay Tech Dual 22 kW | Wawa Power — Konya",
+    meta_title: "Umay Tech Dual 22 kW | Wawa Power",
     meta_description:
-      "Umay Tech Dual 22 kW ticari AC şarj istasyonu ile çift araç şarj kapasitesi sunun. Konya ve çevresinde keşif alın.",
+      "Umay Tech Dual 22 kW ticari AC şarj istasyonu ile çift araç şarj kapasitesi sunun. Teklif ve keşif için Wawa Power ile iletişime geçin.",
   },
   {
     id: "tac-003",
@@ -215,7 +215,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Site yönetimleri ve alışveriş merkezi projeleri için gelir odaklı ticari şarj çözümü.",
-    meta_title: "PİWİN ProHub 2x22 kW | Wawa Power — Konya",
+    meta_title: "PİWİN ProHub 2x22 kW | Wawa Power",
     meta_description:
       "PİWİN ProHub 2x22 kW ticari şarj istasyonu ile iki araç için yüksek verimli altyapı kurun. Teklif isteyin.",
   },
@@ -240,7 +240,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Akaryakıt istasyonu, yol üstü tesis ve büyük otopark projeleri için hızlı DC çözüm.",
-    meta_title: "BENY Rapid 60 kW | Wawa Power — Konya",
+    meta_title: "BENY Rapid 60 kW | Wawa Power",
     meta_description:
       "BENY Rapid 60 kW ticari DC hızlı şarj istasyonu ile yüksek sirkülasyonlu alanlarda güçlü altyapı kurun.",
   },
@@ -265,9 +265,9 @@ export const products: Product[] = [
     in_stock: false,
     description:
       "Uzun yol, filo ve yoğun müşteri trafiğine sahip lokasyonlar için premium hızlı şarj çözümü.",
-    meta_title: "PİWİN UltraFast 120 kW | Wawa Power — Konya",
+    meta_title: "PİWİN UltraFast 120 kW | Wawa Power",
     meta_description:
-      "PİWİN UltraFast 120 kW ile yüksek hacimli ticari DC şarj altyapısı kurun. Konya ve çevresi için teklif alın.",
+      "PİWİN UltraFast 120 kW ile yüksek hacimli ticari DC şarj altyapısı kurun. Teklif almak için Wawa Power ile iletişime geçin.",
   },
   {
     id: "mob-001",
@@ -291,7 +291,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Seyahatler, yazlıklar ve geçici kurulum ihtiyaçları için pratik mobil şarj çözümü.",
-    meta_title: "BENY MobileGo 7.4 kW | Wawa Power — Konya",
+    meta_title: "BENY MobileGo 7.4 kW | Wawa Power",
     meta_description:
       "BENY MobileGo 7.4 kW taşınabilir şarj cihazı ile farklı lokasyonlarda güvenli enerji erişimi sağlayın.",
   },
@@ -316,7 +316,7 @@ export const products: Product[] = [
     in_stock: true,
     description:
       "Fuar, organizasyon, saha operasyonu ve geçici şarj noktaları için profesyonel mobil çözüm.",
-    meta_title: "Umay MobilePro 22 kW | Wawa Power — Konya",
+    meta_title: "Umay MobilePro 22 kW | Wawa Power",
     meta_description:
       "Umay MobilePro 22 kW mobil şarj çözümü ile geçici lokasyonlarda yüksek güçlü enerji altyapısı kurun.",
   },

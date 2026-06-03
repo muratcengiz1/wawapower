@@ -25,9 +25,9 @@ export function ServiceAreaSection() {
         </div>
         <div className="space-y-8">
           <SectionHeading
-            eyebrow="Hizmet Bölgesi"
-            title="İç Anadolu odağında hızlı keşif ve kurulum organizasyonu"
-            description="Konya merkezli ekibimizle çevre illerde keşif planlama, kurulum ve bakım hizmetlerini aynı standartta sürdürüyoruz."
+            eyebrow="Hizmet Kapsamı"
+            title="Türkiye genelinde hızlı keşif ve kurulum organizasyonu"
+            description="Türkiye genelinde keşif planlama, kurulum ve bakım hizmetlerini aynı standartta sürdürüyoruz."
           />
           <div className="grid gap-3">
             {serviceAreas.map((area) => (

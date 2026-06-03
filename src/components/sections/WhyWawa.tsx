@@ -3,10 +3,10 @@ import { CheckCircle2 } from "lucide-react";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 
 const reasons = [
-  "Konya merkezli saha koordinasyonu ve hızlı keşif planlaması",
+  "Türkiye geneli saha koordinasyonu ve hızlı keşif planlaması",
   "SCADA, OG-AG elektrik şebekesi ve enerji nakil hatlarında çok disiplinli yaklaşım",
   "Projelendirme, tesis ve danışmanlık süreçlerini tek elde yönetme",
-  "Konya, Karaman, Aksaray, Niğde ve Kayseri hizmet ağı",
+  "Türkiye geneli kapsamlı hizmet ağı",
   "Yatırım kararlarını ürün, altyapı ve işletme bütünlüğüyle ele alma",
 ];
 

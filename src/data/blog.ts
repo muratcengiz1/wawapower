@@ -15,17 +15,17 @@ export const blogCategoryLabels: Record<BlogCategory, string> = {
  */
 export const blogPosts: BlogPost[] = [
   {
-    slug: "konyada-elektrikli-arac-sarj-agi-genisliyor",
-    title: "Konya EV Şarj Ağı Genişliyor",
+    slug: "turkiyede-elektrikli-arac-sarj-agi-genisliyor",
+    title: "Türkiye EV Şarj Ağı Genişliyor",
     excerpt:
-      "Konya'daki yeni yatırım eğilimleri, ticari noktalar ve konut projelerinde büyüyen EV altyapısı üzerine kısa bir değerlendirme.",
+      "Yeni yatırım eğilimleri, ticari noktalar ve konut projelerinde büyüyen EV altyapısı üzerine kısa bir değerlendirme.",
     description:
-      "Konya’da büyüyen elektrikli araç şarj ağı, yatırım fırsatları ve yerel altyapı ihtiyaçları hakkında güncel bir değerlendirme.",
+      "Türkiye’de büyüyen elektrikli araç şarj ağı, yatırım fırsatları ve altyapı ihtiyaçları hakkında güncel bir değerlendirme.",
     date: "2026-03-18",
     category: "haberler",
     readTime: 4,
     coverImage: "/images/blog/blog-ev-ag.svg",
-    keywords: ["konya elektrikli araç", "şarj ağı", "ev şarj istasyonu konya"],
+    keywords: ["elektrikli araç", "şarj ağı", "ev şarj istasyonu"],
   },
   {
     slug: "ev-icin-dogru-sarj-unitesi-nasil-secilir",

@@ -22,7 +22,7 @@ export function Footer() {
               <div className="leading-tight">
                 <span className="block text-lg font-bold">Wawa Power</span>
                 <span className="text-xs uppercase tracking-[0.24em] text-white/55">
-                  Konya Enerji Çözümleri
+                  Enerji Danışmanlık & Teknoloji
                 </span>
               </div>
             </Link>

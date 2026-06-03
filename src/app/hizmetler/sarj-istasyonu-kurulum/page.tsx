@@ -9,13 +9,12 @@ import {
   installationPackages,
   installationTimeline,
 } from "@/data/services";
-import { serviceAreas } from "@/data/site";
 import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Şarj İstasyonu Kurulumu | Wawa Power — Konya",
+  title: "Şarj İstasyonu Kurulumu | Wawa Power",
   description:
-    "Konya ve çevre illerde profesyonel EV şarj istasyonu kurulumu için keşif, altyapı ve devreye alma hizmeti alın.",
+    "Türkiye genelinde profesyonel EV şarj istasyonu kurulumu için keşif, altyapı ve devreye alma hizmeti alın.",
   path: "/hizmetler/sarj-istasyonu-kurulum",
 });
 
@@ -27,7 +26,7 @@ export default function InstallationServicePage() {
     <>
       <JsonLd
         data={getServiceSchema({
-          title: "Konya ve Çevre İllerde Profesyonel EV Şarj Kurulumu",
+          title: "Profesyonel EV Şarj İstasyonu Kurulumu",
           description:
             "Keşiften devreye almaya kadar profesyonel EV şarj istasyonu kurulum hizmeti.",
           path: "/hizmetler/sarj-istasyonu-kurulum",
@@ -37,7 +36,7 @@ export default function InstallationServicePage() {
       <JsonLd data={getFaqPageSchema(installationFaqs)} />
       <PageHero
         eyebrow="Hizmetler"
-        title="Konya ve Çevre İllerde Profesyonel EV Şarj Kurulumu"
+        title="Profesyonel EV Şarj İstasyonu Kurulumu"
         description="Konut, işyeri ve çok kullanıcılı otopark alanlarında doğru cihaz seçimi, doğru altyapı ve güvenli devreye alma ile anahtar teslim kurulum yapıyoruz."
         primaryCta={{ href: "/iletisim", label: "Ücretsiz Keşif İste" }}
         secondaryCta={{ href: "/urunler/sarj-istasyonlari", label: "Ürünleri İncele" }}
@@ -47,7 +46,7 @@ export default function InstallationServicePage() {
           <div className="panel overflow-hidden p-5 sm:p-6">
             <Image
               src="/images/kurulum-konya.svg"
-              alt="Konya&apos;da şarj istasyonu kurulum süreci görseli"
+              alt="EV şarj istasyonu kurulum süreci görseli"
               width={1200}
               height={720}
               className="h-auto w-full rounded-[1.5rem]"
@@ -77,18 +76,6 @@ export default function InstallationServicePage() {
                   <h3 className="text-2xl font-semibold">{item.title}</h3>
                   <p className="mt-3 text-sm leading-7 text-slate-600">{item.description}</p>
                 </article>
-              ))}
-            </div>
-          </section>
-
-          <section className="space-y-6">
-            <h2 className="text-3xl font-semibold">Hizmet verdiğimiz iller</h2>
-            <div className="grid gap-4">
-              {serviceAreas.map((area) => (
-                <div key={area.il} className="panel p-5">
-                  <p className="font-semibold text-secondary">{area.il}</p>
-                  <p className="mt-2 text-sm leading-7 text-slate-600">{area.aciklama}</p>
-                </div>
               ))}
             </div>
           </section>

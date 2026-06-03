@@ -24,7 +24,7 @@ export function generateMetadata({ params }: PageProps) {
 
   if (!product) {
     return createMetadata({
-      title: "Ürün Bulunamadı | Wawa Power — Konya",
+      title: "Ürün Bulunamadı | Wawa Power",
       description: "Talep ettiğiniz ürün sayfası bulunamadı.",
       path: "/urunler/sarj-istasyonlari",
     });
@@ -121,8 +121,8 @@ export default function ProductDetailPage({ params }: PageProps) {
               <div className="panel p-6">
                 <h2 className="text-lg font-semibold">Kurulum hizmeti de ister misiniz?</h2>
                 <p className="mt-2 text-sm leading-7 text-slate-600">
-                  Konya ve çevre illerde keşif, kablolama, pano düzenleme ve devreye
-                  alma hizmetlerini aynı ekip ile planlıyoruz.
+                  Türkiye genelinde keşif, kablolama, pano düzenleme ve devreye alma
+                  hizmetlerini aynı ekip ile planlıyoruz.
                 </p>
                 <Link
                   href="/hizmetler/sarj-istasyonu-kurulum"

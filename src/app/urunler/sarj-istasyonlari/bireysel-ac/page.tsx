@@ -4,7 +4,7 @@ import { getProductsByCategory } from "@/data/products";
 import { createMetadata, getBreadcrumbSchema } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "AC Bireysel Şarj İstasyonları | Wawa Power — Konya",
+  title: "AC Bireysel Şarj İstasyonları | Wawa Power",
   description:
     "Ev ve villa kullanımı için 7.4 kW, 11 kW ve 22 kW bireysel AC şarj istasyonlarını inceleyin.",
   path: "/urunler/sarj-istasyonlari/bireysel-ac",

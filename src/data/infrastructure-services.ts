@@ -35,17 +35,17 @@ export const infrastructureServices: Record<
     slug: "scada-yapim-isleri",
     path: "/hizmetler/scada-yapim-isleri",
     eyebrow: "SCADA & Otomasyon",
-    title: "Konya SCADA Yapım İşleri ve Otomasyon Çözümleri",
-    metaTitle: "SCADA Yapım İşleri | Wawa Power — Konya",
+    title: "SCADA Yapım İşleri ve Otomasyon Çözümleri",
+    metaTitle: "SCADA Yapım İşleri | Wawa Power",
     metaDescription:
-      "Konya ve çevre illerde enerji tesisleri için SCADA, uzaktan izleme, saha otomasyonu ve devreye alma hizmetleri.",
+      "Enerji tesisleri için SCADA, uzaktan izleme, saha otomasyonu ve devreye alma hizmetleri. Türkiye genelinde proje desteği.",
     description:
       "Enerji tesisleri, GES sahaları, trafo merkezleri ve endüstriyel işletmeler için ölçüm, izleme, kontrol ve raporlama altyapısını projeden devreye almaya kadar kuruyoruz.",
     leadType: "scada",
     keywords: [
-      "scada yapım işleri konya",
+      "scada yapım işleri",
       "enerji scada otomasyon",
-      "uzaktan izleme sistemi konya",
+      "uzaktan izleme sistemi",
       "ges scada kurulumu",
     ],
     summary:
@@ -110,16 +110,16 @@ export const infrastructureServices: Record<
     slug: "og-ag-elektrik-sebekesi",
     path: "/hizmetler/og-ag-elektrik-sebekesi",
     eyebrow: "OG-AG Elektrik",
-    title: "Konya OG-AG Elektrik Şebekesi Projelendirme ve Tesis",
-    metaTitle: "OG-AG Elektrik Şebekesi | Wawa Power — Konya",
+    title: "OG-AG Elektrik Şebekesi Projelendirme ve Tesis",
+    metaTitle: "OG-AG Elektrik Şebekesi | Wawa Power",
     metaDescription:
-      "Konya çevresinde OG-AG elektrik şebekesi projelendirme, tesis, pano, kablo ve devreye alma hizmetleri.",
+      "OG-AG elektrik şebekesi projelendirme, tesis, pano, kablo ve devreye alma hizmetleri. Türkiye genelinde proje desteği.",
     description:
       "Sanayi tesisleri, ticari yapılar ve enerji üretim sahaları için orta gerilim ve alçak gerilim elektrik altyapılarını güvenli, ölçeklenebilir ve mevzuata uyumlu şekilde planlıyoruz.",
     leadType: "og-ag-sebekesi",
     keywords: [
-      "og ag elektrik şebekesi konya",
-      "orta gerilim proje konya",
+      "og ag elektrik şebekesi",
+      "orta gerilim proje",
       "alçak gerilim tesis işleri",
       "elektrik şebekesi projelendirme",
     ],
@@ -169,9 +169,9 @@ export const infrastructureServices: Record<
           "Proje kapsamına göre ana dağıtım panosu, tali panolar, kompanzasyon ve koruma ekipmanları birlikte planlanabilir.",
       },
       {
-        question: "Konya dışındaki illere hizmet veriyor musunuz?",
+        question: "Farklı şehirlerde proje yapıyor musunuz?",
         answer:
-          "Konya merkezli çalışıyoruz; Karaman, Aksaray, Niğde ve Kayseri için proje bazlı keşif ve saha desteği veriyoruz.",
+          "Evet. Türkiye genelinde proje bazlı keşif ve saha desteği veriyoruz. Lokasyonunuzu bizimle paylaşın, birlikte planlayalım.",
       },
     ],
     defaultMessage: "OG-AG elektrik şebekesi projesi için keşif ve teklif almak istiyorum.",
@@ -180,17 +180,17 @@ export const infrastructureServices: Record<
     slug: "yeralti-tesisleri",
     path: "/hizmetler/yeralti-tesisleri",
     eyebrow: "Yeraltı Elektrik Tesisleri",
-    title: "Konya Yeraltı Elektrik Tesisleri ve Kablo Altyapısı",
-    metaTitle: "Yeraltı Elektrik Tesisleri | Wawa Power — Konya",
+    title: "Yeraltı Elektrik Tesisleri ve Kablo Altyapısı",
+    metaTitle: "Yeraltı Elektrik Tesisleri | Wawa Power",
     metaDescription:
-      "Konya ve çevre illerde yeraltı elektrik tesisleri, kablo güzergahı, kanal, boru ve altyapı uygulamaları.",
+      "Yeraltı elektrik tesisleri, kablo güzergahı, kanal, boru ve altyapı uygulamaları. Türkiye genelinde proje desteği.",
     description:
       "Kablo güzergahı planlama, kanal-boru altyapısı, saha koordinasyonu ve elektriksel devreye alma adımlarıyla yeraltı enerji tesislerini güvenli ve sürdürülebilir şekilde kuruyoruz.",
     leadType: "yeralti-tesisleri",
     keywords: [
-      "yeraltı elektrik tesisleri konya",
+      "yeraltı elektrik tesisleri",
       "yeraltı kablo altyapısı",
-      "enerji altyapısı konya",
+      "enerji altyapısı",
       "kablo güzergahı tesis",
     ],
     summary:
@@ -250,15 +250,15 @@ export const infrastructureServices: Record<
     slug: "enerji-nakil-hatlari",
     path: "/hizmetler/enerji-nakil-hatlari",
     eyebrow: "Enerji Nakil Hatları",
-    title: "Konya Enerji Nakil Hattı Projelendirme ve Tesis",
-    metaTitle: "Enerji Nakil Hatları | Wawa Power — Konya",
+    title: "Enerji Nakil Hattı Projelendirme ve Tesis",
+    metaTitle: "Enerji Nakil Hatları | Wawa Power",
     metaDescription:
-      "Konya çevresinde enerji nakil hattı projelendirme, güzergah planlama, tesis ve devreye alma danışmanlığı.",
+      "Enerji nakil hattı projelendirme, güzergah planlama, tesis ve devreye alma danışmanlığı. Türkiye genelinde proje desteği.",
     description:
       "Enerji üretim sahaları, trafo merkezleri ve endüstriyel tesisler için enerji nakil hattı güzergahını, bağlantı senaryosunu ve saha uygulamasını teknik gerekliliklere göre planlıyoruz.",
     leadType: "enerji-nakil-hatlari",
     keywords: [
-      "enerji nakil hattı konya",
+      "enerji nakil hattı",
       "enh projelendirme",
       "enerji nakil hattı tesis",
       "trafo bağlantı hattı",
@@ -271,7 +271,7 @@ export const infrastructureServices: Record<
       "Direk, kablo, koruma ve bağlantı ekipmanı koordinasyonu",
       "Saha uygulama planı ve yüklenici koordinasyonu",
       "Devreye alma, ölçüm ve teknik teslim desteği",
-      "Konya ve çevre iller için proje bazlı danışmanlık",
+      "Türkiye geneli için proje bazlı danışmanlık",
     ],
     sectors: ["GES projeleri", "Trafo merkezleri", "Sanayi tesisleri", "Kırsal enerji altyapısı"],
     process: [
@@ -309,9 +309,9 @@ export const infrastructureServices: Record<
           "Saha koşulları, mesafe, maliyet, bakım erişimi ve izin süreçleri değerlendirilerek uygun teknik çözüm belirlenir.",
       },
       {
-        question: "Çevre illerde proje yapıyor musunuz?",
+        question: "Farklı şehirlerde proje yapıyor musunuz?",
         answer:
-          "Konya merkezli çalışıyoruz; Karaman, Aksaray, Niğde ve Kayseri için proje bazlı teknik destek sunuyoruz.",
+          "Evet. Türkiye genelinde proje bazlı teknik destek sunuyoruz. Lokasyonunuzu bizimle paylaşın, birlikte değerlendirelim.",
       },
     ],
     defaultMessage: "Enerji nakil hattı projesi için keşif ve danışmanlık almak istiyorum.",
