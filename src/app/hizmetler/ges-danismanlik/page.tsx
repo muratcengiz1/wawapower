@@ -4,7 +4,6 @@ import { FaqList } from "@/components/shared/FaqList";
 import { InquiryForm } from "@/components/shared/InquiryForm";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { PageHero } from "@/components/shared/PageHero";
-import { SavingsCalculator } from "@/components/shared/SavingsCalculator";
 import { gesFaqs, gesProcess } from "@/data/services";
 import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 
@@ -90,8 +89,6 @@ export default function GesConsultingPage() {
               </article>
             ))}
           </section>
-
-          <SavingsCalculator />
 
           <section className="grid gap-8 lg:grid-cols-[1fr_0.95fr]">
             <div className="space-y-6">

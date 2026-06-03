@@ -121,7 +121,7 @@ export function Header() {
               {siteConfig.phoneDisplay}
             </a>
             <Link
-              href="/teklif-sihirbazi"
+              href="/iletisim"
               onClick={() => trackEvent("cta_click", { location: "header", cta: "Teklif İste" })}
               className={buttonVariants({
                 className:
@@ -186,7 +186,7 @@ export function Header() {
                     onNavigate={() => setMobileOpen(false)}
                   />
                   <Link
-                    href="/teklif-sihirbazi"
+                    href="/iletisim"
                     onClick={() => {
                       trackEvent("cta_click", {
                         location: "mobile_sheet",
