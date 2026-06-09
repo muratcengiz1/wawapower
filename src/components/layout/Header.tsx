@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, MessageCircle, Phone, Zap } from "lucide-react";
+import { ChevronDown, Menu, MessageCircle, Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -59,28 +60,26 @@ export function Header() {
     >
       <div className="section-shell">
         <div className="flex h-16 items-center justify-between gap-4 lg:h-20">
-          <Link href="/" className="flex items-center gap-3">
-            <div className="flex size-11 items-center justify-center rounded-2xl bg-primary text-white shadow-lg shadow-primary/25">
-              <Zap className="size-5" />
-            </div>
-            <div className="leading-tight">
-              <span
-                className={cn(
-                  "block text-base font-bold sm:text-lg",
-                  solidHeader ? "text-secondary" : "text-white"
-                )}
-              >
-                Wawa Power
-              </span>
-              <span
-                className={cn(
-                  "block text-[11px] uppercase tracking-[0.24em]",
-                  solidHeader ? "text-secondary/70" : "text-white/60"
-                )}
-              >
-                Enerji Altyapısı
-              </span>
-            </div>
+          <Link
+            href="/"
+            className="flex shrink-0 items-center"
+            aria-label="Wawa Power ana sayfa"
+          >
+            <span
+              className={cn(
+                "relative block h-11 w-36 overflow-hidden rounded-2xl bg-white/95 shadow-lg ring-1 ring-white/70 transition-all duration-300 sm:h-12 sm:w-40 lg:h-14 lg:w-48",
+                solidHeader ? "shadow-secondary/10" : "shadow-black/10"
+              )}
+            >
+              <Image
+                src={siteConfig.logoPath}
+                alt="Wawa Power logo"
+                fill
+                sizes="(max-width: 640px) 144px, (max-width: 1024px) 160px, 192px"
+                className="object-contain px-2 py-1.5"
+                priority
+              />
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex">

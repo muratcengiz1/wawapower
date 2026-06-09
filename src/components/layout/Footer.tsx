@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Phone, Zap } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 
 import { footerGroups, siteConfig, socialLinks } from "@/data/site";
 import { trackEvent } from "@/lib/analytics";
@@ -15,16 +16,20 @@ export function Footer() {
       <div className="section-shell py-14 lg:py-20">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.45fr_repeat(3,minmax(0,0.85fr))]">
           <div className="space-y-5">
-            <Link href="/" className="flex items-center gap-3">
-              <div className="flex size-11 items-center justify-center rounded-2xl bg-primary text-white shadow-lg shadow-primary/20">
-                <Zap className="size-5" />
-              </div>
-              <div className="leading-tight">
-                <span className="block text-lg font-bold">Wawa Power</span>
-                <span className="text-xs uppercase tracking-[0.24em] text-white/55">
-                  Enerji Danışmanlık & Teknoloji
-                </span>
-              </div>
+            <Link
+              href="/"
+              className="inline-flex"
+              aria-label="Wawa Power ana sayfa"
+            >
+              <span className="relative block h-20 w-56 overflow-hidden rounded-2xl bg-white shadow-xl shadow-black/10 ring-1 ring-white/10">
+                <Image
+                  src={siteConfig.logoPath}
+                  alt="Wawa Power logo"
+                  fill
+                  sizes="224px"
+                  className="object-contain px-3 py-2"
+                />
+              </span>
             </Link>
             <p className="max-w-sm text-sm leading-7 text-white/70">
               {siteConfig.description}

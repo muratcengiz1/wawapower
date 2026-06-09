@@ -25,7 +25,7 @@ export const siteConfig = {
   addressLocality: "Karatay",
   addressRegion: "Konya",
   addressCountry: "TR",
-  logoPath: "/images/logo-wawapower.svg",
+  logoPath: "/images/logo-wawapower.png",
   provinces: ["Türkiye"],
 };
 
