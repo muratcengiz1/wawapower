@@ -1,4 +1,5 @@
-/* Entrance of the contact map: the street is drawn, then the pin drops and sends out two rings.
+/* The contact map appears in steps: the street is drawn, the pin drops and sends out two rings,
+   then the ways into the building show up.
    "still" is the finished map, also used without JavaScript, while paused and with reduced motion. */
 .ring {
   opacity: 0;
@@ -9,7 +10,8 @@
   stroke-dashoffset: 1;
 }
 
-.map[data-state="waiting"] .pin {
+.map[data-state="waiting"] .pin,
+.map[data-state="waiting"] .entrances {
   opacity: 0;
 }
 
@@ -20,6 +22,10 @@
 
 .map[data-state="playing"] .pin {
   animation: drop 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) 0.9s backwards;
+}
+
+.map[data-state="playing"] .entrances {
+  animation: appear 0.6s ease-out 1.7s backwards;
 }
 
 .map[data-state="playing"] .ring {
@@ -40,6 +46,12 @@
   from {
     opacity: 0;
     transform: translateY(-130px);
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
   }
 }
 

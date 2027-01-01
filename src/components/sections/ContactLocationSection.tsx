@@ -25,7 +25,7 @@ export function ContactLocationSection() {
           <GoogleMapsLink />
         </div>
         <ContactMap
-          label={`Wawa Power'ın ${street} üzerindeki yerini gösteren harita`}
+          label={`Wawa Power'ın ${street} üzerindeki yerini, bina girişlerini ve otoparktan girişi gösteren harita`}
           className="mt-4 min-h-80 flex-1 sm:min-h-[28rem]"
         />
       </div>
@@ -33,7 +33,7 @@ export function ContactLocationSection() {
         <StreetScene
           data={streetData}
           title="Binamız ve katımız"
-          label={`${street} üzerindeki ${block} binası, ${floorText}`}
+          label={`${street} üzerindeki ${block} binası, ${floorText}. Bina girişleri iki kısa kenarda, otoparktan giriş ofisin bulunduğu cephede.`}
           className="-mx-5 mt-4 h-80 sm:-mx-6 sm:h-[26rem]"
         />
       </div>

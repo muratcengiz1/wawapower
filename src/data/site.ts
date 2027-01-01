@@ -27,7 +27,7 @@ export const siteConfig = {
   addressCountry: "TR",
   /** Opens the Google Maps entry of Konya Ticaret Merkezi (KTM). */
   googleMapsUrl: "https://www.google.com/maps?cid=6747743165014618035",
-  /** Where the office is inside KTM. `floor` counts up from the ground floor, which is 0. */
+  /** The office in KTM. `floor` counts up from the ground floor, which is 0. See office-access.ts. */
   office: {
     block: "KTM B Blok",
     street: "Medcezir Caddesi",

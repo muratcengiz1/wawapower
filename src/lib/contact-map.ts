@@ -1,4 +1,5 @@
 import mapData from "@/data/contact-map.json";
+import { officeAccess, type MapPoint as Point } from "@/data/office-access";
 import type { StreetData } from "@/lib/street-scene";
 
 /**
@@ -6,8 +7,6 @@ import type { StreetData } from "@/lib/street-scene";
  * Used on the server only, so the full data file never reaches the browser.
  * The data is in metres around the office building, x to the east and y to the south.
  */
-type Point = readonly [number, number];
-
 type Road = { name: string; kind: string; points: Point[] };
 
 const roads = mapData.roads as unknown as Road[];
@@ -47,6 +46,8 @@ const mainStreetPieces = new Set(
 /** Map pixels per metre. */
 const SCALE = 1.4;
 export const MAP_HALF_SIZE = 480 * SCALE;
+
+const toMap = ([x, y]: Point) => ({ x: Math.round(x * SCALE), y: Math.round(y * SCALE) });
 
 const toPath = (points: readonly Point[], close = false) =>
   `M${points.map((point) => point.map((value) => Math.round(value * SCALE)).join(" ")).join("L")}${close ? "Z" : ""}`;
@@ -114,6 +115,20 @@ function placeLabel(name: string) {
   };
 }
 
+/** The arrowhead at the end of a way in, in metres. */
+function arrowHead(path: readonly Point[], size: number): Point[] {
+  const [x, y] = path[path.length - 1];
+  const [fromX, fromY] = path[path.length - 2];
+  const length = Math.hypot(x - fromX, y - fromY);
+  const [stepX, stepY] = [((x - fromX) / length) * size, ((y - fromY) / length) * size];
+
+  return [
+    [x + stepX, y + stepY],
+    [x - stepY * 0.8, y + stepX * 0.8],
+    [x + stepY * 0.8, y - stepX * 0.8],
+  ];
+}
+
 export const mapDrawing = {
   buildings: buildings.map((points) => toPath(points, true)).join(""),
   target: toPath(target, true),
@@ -130,6 +145,15 @@ export const mapDrawing = {
     path: Array.from(mainStreetPieces, (road) => toPath(road.points)).join(""),
   },
   labels: LABELS.map(placeLabel).filter((label) => label !== null),
+  pin: toMap(officeAccess.pin),
+  entrances: officeAccess.entrances.map(({ kind, label, path, labelAt }) => ({
+    kind,
+    label,
+    path: toPath(path),
+    head: toPath(arrowHead(path, 6), true),
+    start: toMap(path[0]),
+    labelAt: toMap(labelAt),
+  })),
 };
 
 const isWithin = (points: readonly Point[], distance: number) =>
@@ -145,7 +169,19 @@ export function getStreetData(
   return {
     ...floor,
     target,
-    buildings: buildings.filter((points) => isWithin(points, 230)),
+    office: officeAccess.area,
+    entrances: officeAccess.entrances.map(({ kind, label, path }) => ({
+      kind,
+      label,
+      path,
+      head: arrowHead(path, 4),
+    })),
+    buildings: buildings
+      .filter((points) => isWithin(points, 230))
+      .map((points) => ({
+        points,
+        attached: points.some((point) => target.some((corner) => isSame(point, corner))),
+      })),
     roads: [...nearby]
       .sort((a, b) => Number(mainStreetPieces.has(a)) - Number(mainStreetPieces.has(b)))
       .map((road) => ({
