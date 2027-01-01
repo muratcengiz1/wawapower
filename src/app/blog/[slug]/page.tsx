@@ -4,7 +4,12 @@ import { notFound } from "next/navigation";
 import { BlogCard } from "@/components/shared/BlogCard";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { JsonLd } from "@/components/shared/JsonLd";
-import { blogPosts, getBlogPostBySlug, getBlogPostContent } from "@/data/blog";
+import {
+  blogCategoryLabels,
+  blogPosts,
+  getBlogPostBySlug,
+  getBlogPostContent,
+} from "@/data/blog";
 import { createMetadata, getBreadcrumbSchema } from "@/lib/site";
 import { formatDate } from "@/lib/utils";
 
@@ -63,7 +68,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <Breadcrumbs items={breadcrumbs} />
           <article className="mx-auto max-w-4xl space-y-8">
             <div className="space-y-4 text-center">
-              <span className="eyebrow">{post.category}</span>
+              <span className="eyebrow">{blogCategoryLabels[post.category]}</span>
               <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl">
                 {post.title}
               </h1>

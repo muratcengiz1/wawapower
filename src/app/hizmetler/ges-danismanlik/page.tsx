@@ -10,7 +10,7 @@ import { createMetadata, getFaqPageSchema, getServiceSchema } from "@/lib/site";
 export const metadata = createMetadata({
   title: "GES Danışmanlık | Wawa Power",
   description:
-    "Türkiye genelinde GES fizibilite, mühendislik, lisans ve EPC süreçlerinde uçtan uca danışmanlık alın.",
+    "Türkiye genelinde GES fizibilite, mühendislik, başvuru ve EPC süreçlerinde uçtan uca danışmanlık alın.",
   path: "/hizmetler/ges-danismanlik",
 });
 
@@ -24,7 +24,7 @@ export default function GesConsultingPage() {
         data={getServiceSchema({
           title: "GES Projenizde Başından Sonuna Yanınızdayız",
           description:
-            "Fizibilite, lisans, mühendislik, EPC ve işletme süreçlerini kapsayan GES danışmanlık hizmeti.",
+            "Fizibilite, başvuru, mühendislik, EPC ve işletme süreçlerini kapsayan GES danışmanlık hizmeti.",
           path: "/hizmetler/ges-danismanlik",
           leadType: "ges-danismanlik",
         })}

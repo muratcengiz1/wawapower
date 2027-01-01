@@ -263,18 +263,18 @@ export const products: Product[] = [
     brand: "BENY",
     power_kw: 7.4,
     current_a: 32,
-    connector_type: "Schuko",
+    connector_type: "Type2",
     phases: 1,
     features: [
       "Taşınabilir kompakt tasarım",
-      "Schuko priz uyumluluğu",
+      "32 A için sanayi tipi priz gerekir",
       "Kablo koruma sensörü",
       "Acil durum ve seyahat kullanımı",
     ],
     images: ["/images/products/ev-mobil.svg"],
     in_stock: true,
     description:
-      "Seyahatler, yazlıklar ve geçici kurulum ihtiyaçları için pratik mobil şarj çözümü.",
+      "Seyahatler, yazlıklar ve geçici kurulum ihtiyaçları için pratik mobil şarj çözümü. 7,4 kW güç için ayrı bir hat ve 32 A sanayi tipi priz gerekir; ev tipi prizde bu güçte kullanılmaz.",
     meta_title: "BENY MobileGo 7.4 kW | Wawa Power",
     meta_description:
       "BENY MobileGo 7.4 kW taşınabilir şarj cihazı ile farklı lokasyonlarda güvenli enerji erişimi sağlayın.",

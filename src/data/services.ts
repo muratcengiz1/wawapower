@@ -127,8 +127,8 @@ export const gesProcess: ProcessStep[] = [
     description: "Tüketim verisi, saha ölçümü ve yatırım geri dönüş senaryoları hazırlanır.",
   },
   {
-    title: "Lisans Başvurusu (EPDK)",
-    description: "Mevzuat uygunluğu ve başvuru evraklarının koordinasyonu yürütülür.",
+    title: "Bağlantı Başvurusu",
+    description: "Lisanssız GES başvurusu elektrik dağıtım şirketine yapılır; evrak ve takip yürütülür.",
   },
   {
     title: "Mühendislik Projesi",

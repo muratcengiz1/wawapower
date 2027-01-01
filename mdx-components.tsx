@@ -7,7 +7,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
     h2: ({ className, ...props }) => (
       <h2
-        className={`mt-10 text-2xl font-semibold tracking-tight text-secondary ${className ?? ""}`}
+        className={`mt-10 text-2xl font-semibold tracking-tight text-secondary first:mt-0 ${className ?? ""}`}
         {...props}
       />
     ),

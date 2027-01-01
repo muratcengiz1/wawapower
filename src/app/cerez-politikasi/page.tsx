@@ -37,6 +37,15 @@ export default function CookiePolicyPage() {
               </p>
             </section>
             <section className="space-y-3">
+              <h2 className="text-2xl font-semibold">Şarj istasyonları haritası</h2>
+              <p className="text-sm leading-8 text-slate-600">
+                Blogdaki Konya şarj haritası, Open Charge Map hizmetinden yüklenir. Harita
+                yalnızca analitik çerezleri kabul ettiğinizde veya &quot;Haritayı aç&quot;
+                düğmesine bastığınızda açılır. Açıldığında tarayıcınız bu hizmete bağlanır ve
+                hizmet kendi analitik çerezlerini kullanır.
+              </p>
+            </section>
+            <section className="space-y-3">
               <h2 className="text-2xl font-semibold">Tercih yönetimi</h2>
               <p className="text-sm leading-8 text-slate-600">
                 İlk ziyaretinizde gösterilen banner üzerinden analitik çerezleri kabul
