@@ -1,3 +1,4 @@
+import { ChargingMapSection } from "@/components/sections/ChargingMapSection";
 import { ContactBannerSection } from "@/components/sections/ContactBannerSection";
 import { FeaturedProductsSection } from "@/components/sections/FeaturedProductsSection";
 import { HeroSection } from "@/components/sections/HeroSection";
@@ -13,6 +14,7 @@ export default function HomePage() {
       <ServicesOverview />
       <WhyWawa />
       <FeaturedProductsSection />
+      <ChargingMapSection />
       <ReferenceBanner />
       <LatestPostsSection />
       <ContactBannerSection />
