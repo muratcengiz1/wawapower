@@ -48,7 +48,7 @@ const securityHeaders = [
       "font-src 'self' data:",
       "img-src 'self' data: https:",
       connectSrc,
-      "frame-src https://www.google.com",
+      "frame-src https://www.google.com https://map.openchargemap.io",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",

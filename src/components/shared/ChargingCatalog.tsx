@@ -19,15 +19,10 @@ export function ChargingCatalog({
 }) {
   const [brand, setBrand] = useState("all");
   const [powerRange, setPowerRange] = useState("all");
-  const [priceMode, setPriceMode] = useState("all");
   const [stockOnly, setStockOnly] = useState(false);
 
   const filteredProducts = products.filter((product) => {
     const brandMatches = brand === "all" || product.brand === brand;
-    const priceMatches =
-      priceMode === "all" ||
-      (priceMode === "fixed" && !product.price_on_request) ||
-      (priceMode === "request" && product.price_on_request);
     const stockMatches = !stockOnly || product.in_stock;
     const powerMatches =
       powerRange === "all" ||
@@ -37,7 +32,7 @@ export function ChargingCatalog({
         product.power_kw <= 30) ||
       (powerRange === "30-plus" && product.power_kw > 30);
 
-    return brandMatches && priceMatches && stockMatches && powerMatches;
+    return brandMatches && stockMatches && powerMatches;
   });
 
   return (
@@ -84,17 +79,6 @@ export function ChargingCatalog({
                     {item}
                   </option>
                 ))}
-              </select>
-            </FilterGroup>
-            <FilterGroup title="Fiyat">
-              <select
-                className="input-shell"
-                value={priceMode}
-                onChange={(event) => setPriceMode(event.target.value)}
-              >
-                <option value="all">Tümü</option>
-                <option value="fixed">Fiyatı görünen ürünler</option>
-                <option value="request">Teklifle sunulan ürünler</option>
               </select>
             </FilterGroup>
             <label className="flex items-center gap-3 rounded-2xl bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700">

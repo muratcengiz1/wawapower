@@ -5,12 +5,15 @@ import { ArrowRight, BatteryCharging, Building2, Layers3 } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import type { Product } from "@/types";
 import { chargingCategoryLabels } from "@/data/products";
-import { formatCurrency } from "@/lib/utils";
+import { cn } from "@/lib/utils";
 
 /**
- * Displays a single EV charging product card.
+ * Displays a single EV charging product card. The products are not sold online, so it leads to the
+ * details and to the inquiry form instead of a price.
  */
-export function ProductCard({ product, href }: { product: Product; href?: string }) {
+export function ProductCard({ product }: { product: Product }) {
+  const href = `/urunler/sarj-istasyonlari/${product.slug}`;
+
   return (
     <article className="panel overflow-hidden">
       <div className="relative aspect-[16/11] overflow-hidden bg-slate-100">
@@ -50,24 +53,20 @@ export function ProductCard({ product, href }: { product: Product; href?: string
             <p className="text-slate-500">Altyapı</p>
           </div>
         </div>
-        <div className="flex items-center justify-between gap-3">
-          <div>
-            <p className="text-lg font-semibold text-secondary">
-              {product.price_on_request ? "Fiyat Alın" : formatCurrency(product.price)}
-            </p>
-            <p className="text-sm text-slate-500">
-              {product.in_stock ? "Stokta" : "Siparişle"}
-            </p>
-          </div>
+        <p className="text-sm text-slate-500">{product.in_stock ? "Stokta" : "Siparişle"}</p>
+        <div className="flex flex-wrap gap-3">
           <Link
-            href={href ?? `/urunler/sarj-istasyonlari/${product.slug}`}
-            className={buttonVariants({
-              variant: "outline",
-              className: "h-11 rounded-full px-5",
-            })}
+            href={href}
+            className={cn(buttonVariants({ variant: "outline" }), "h-11 flex-1 rounded-full px-5")}
           >
             İncele
-            <ArrowRight className="ml-2 size-4" />
+            <ArrowRight className="size-4" />
+          </Link>
+          <Link
+            href={`${href}#teklif`}
+            className={cn(buttonVariants(), "h-11 flex-1 rounded-full px-5")}
+          >
+            İletişime Geç
           </Link>
         </div>
       </div>

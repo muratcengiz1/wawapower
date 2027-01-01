@@ -32,8 +32,6 @@ export interface Product {
   current_a: number;
   connector_type: ConnectorType;
   phases: 1 | 3;
-  price?: number;
-  price_on_request: boolean;
   features: string[];
   images: string[];
   datasheet_url?: string;

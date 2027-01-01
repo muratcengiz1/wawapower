@@ -150,7 +150,7 @@ export function getFaqPageSchema(items: FaqItem[]) {
 }
 
 /**
- * Creates product schema for EV charging products.
+ * Creates product schema for EV charging products. They are not sold online, so it has no offer.
  */
 export function getProductSchema(product: Product) {
   return {
@@ -164,15 +164,7 @@ export function getProductSchema(product: Product) {
       name: product.brand,
     },
     image: product.images.map((image) => absoluteUrl(image)),
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "TRY",
-      availability: product.in_stock
-        ? "https://schema.org/InStock"
-        : "https://schema.org/PreOrder",
-      url: absoluteUrl(`/urunler/sarj-istasyonlari/${product.slug}`),
-      price: product.price,
-    },
+    url: absoluteUrl(`/urunler/sarj-istasyonlari/${product.slug}`),
   };
 }
 

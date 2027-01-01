@@ -113,7 +113,7 @@ export function getLatestBlogPosts(limit = 3) {
  */
 export async function getBlogPostContent(slug: string) {
   const loaders = {
-    "konyada-elektrikli-arac-sarj-agi-genisliyor": () =>
+    "turkiyede-elektrikli-arac-sarj-agi-genisliyor": () =>
       import("@/content/blog/konyada-elektrikli-arac-sarj-agi-genisliyor.mdx"),
     "ev-icin-dogru-sarj-unitesi-nasil-secilir": () =>
       import("@/content/blog/ev-icin-dogru-sarj-unitesi-nasil-secilir.mdx"),

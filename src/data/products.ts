@@ -25,8 +25,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Type2",
     phases: 1,
-    price: 18500,
-    price_on_request: false,
     features: [
       "Wi-Fi ve mobil uygulama desteği",
       "RFID kullanıcı doğrulaması",
@@ -51,8 +49,6 @@ export const products: Product[] = [
     current_a: 16,
     connector_type: "Type2",
     phases: 3,
-    price: 23900,
-    price_on_request: false,
     features: [
       "Üç fazlı altyapıya tam uyum",
       "Zamanlama ve seans yönetimi",
@@ -77,8 +73,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Type2",
     phases: 3,
-    price: 32900,
-    price_on_request: false,
     features: [
       "OCPP 1.6 uyumluluğu",
       "Uzaktan erişim ve raporlama",
@@ -103,7 +97,6 @@ export const products: Product[] = [
     current_a: 63,
     connector_type: "CCS",
     phases: 3,
-    price_on_request: true,
     features: [
       "30 kW DC hızlı şarj",
       "7 inç dokunmatik ekran",
@@ -128,7 +121,6 @@ export const products: Product[] = [
     current_a: 63,
     connector_type: "CCS",
     phases: 3,
-    price_on_request: true,
     features: [
       "CCS2 ve CHAdeMO opsiyonu",
       "Dış mekan kullanım sınıfı",
@@ -153,8 +145,6 @@ export const products: Product[] = [
     current_a: 16,
     connector_type: "Type2",
     phases: 3,
-    price: 44900,
-    price_on_request: false,
     features: [
       "OCPP uyumlu ticari yönetim",
       "RFID kart ve kullanıcı tanımı",
@@ -179,7 +169,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Type2",
     phases: 3,
-    price_on_request: true,
     features: [
       "Çift soket yapısı",
       "Yük dengeleme destekli mimari",
@@ -204,7 +193,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Type2",
     phases: 3,
-    price_on_request: true,
     features: [
       "İki bağımsız 22 kW çıkış",
       "Site ve AVM senaryolarına uygun",
@@ -229,7 +217,6 @@ export const products: Product[] = [
     current_a: 150,
     connector_type: "CCS",
     phases: 3,
-    price_on_request: true,
     features: [
       "60 kW ticari DC hızlı şarj",
       "CCS2 + CHAdeMO desteği",
@@ -254,7 +241,6 @@ export const products: Product[] = [
     current_a: 250,
     connector_type: "CCS",
     phases: 3,
-    price_on_request: true,
     features: [
       "120 kW yüksek hızlı DC şarj",
       "Dinamik güç paylaşımı",
@@ -279,8 +265,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Schuko",
     phases: 1,
-    price: 12900,
-    price_on_request: false,
     features: [
       "Taşınabilir kompakt tasarım",
       "Schuko priz uyumluluğu",
@@ -305,7 +289,6 @@ export const products: Product[] = [
     current_a: 32,
     connector_type: "Type2",
     phases: 3,
-    price_on_request: true,
     features: [
       "Tekerlekli saha tipi gövde",
       "Etkinlik ve filo desteği",

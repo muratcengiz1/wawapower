@@ -108,7 +108,7 @@ export default function ProductDetailPage({ params }: PageProps) {
               </div>
             </div>
 
-            <div className="space-y-6">
+            <div id="teklif" className="scroll-mt-28 space-y-6">
               <InquiryForm
                 compact
                 title="Bu ürün için teklif isteyin"
