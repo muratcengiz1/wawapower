@@ -106,6 +106,7 @@ export const serviceNavigationGroups: NavigationGroup[] = [
     title: "Elektrik İşleri",
     items: [
       { href: "/hizmetler/ges-danismanlik", label: "GES Danışmanlık" },
+      { href: "/ges-simulatoru", label: "GES Simülatörü" },
       {
         href: "/hizmetler/og-ag-elektrik-sebekesi",
         label: "OG-AG Elektrik Şebekesi",
