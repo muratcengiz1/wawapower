@@ -15,6 +15,60 @@ export const blogCategoryLabels: Record<BlogCategory, string> = {
  */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "apartmanlarda-sarj-istasyonu-hukuki-surec",
+    title: "Apartmana Şarj Ünitesi Nasıl Kurulur?",
+    excerpt:
+      "Ruhsat gerekir mi, kaç komşunun onayı lazım, elektrik hangi sayaçtan gelecek? İzinler ve adımlar, yönetmelik maddeleriyle.",
+    description:
+      "Apartman otoparkına şarj ünitesi kurmak için gereken izinler, kat maliki onayı, sayaç seçenekleri ve 2027’deki 3.000 kWh sınırı.",
+    date: "2026-01-29",
+    updated: "2027-01-01",
+    category: "teknik-rehber",
+    readTime: 4,
+    coverImage: "/images/blog/blog-apartman-sarj.svg",
+    keywords: ["apartmanda şarj istasyonu", "site yönetimi ev şarj", "kat malikleri kararı şarj"],
+  },
+  {
+    slug: "cati-ges-saatlik-mahsuplasma",
+    title: "İş Yeri Çatısında GES: Saatlik Hesap",
+    excerpt:
+      "Mayıs 2026’dan beri güneş üretimi ile tüketim saat saat karşılaştırılıyor. Kim ne kadar etkileniyor, hangi güç doğru?",
+    description:
+      "Saatlik mahsuplaşma iş yeri çatı GES’lerini nasıl etkiliyor? Konya için 100 kWp örneği, 2027 bedelleri ve doğru gücü seçme adımları.",
+    date: "2027-01-01",
+    category: "ges",
+    readTime: 4,
+    coverImage: "/images/blog/blog-mahsuplasma.svg",
+    keywords: ["saatlik mahsuplaşma", "çatı ges konya", "iş yeri güneş enerjisi"],
+  },
+  {
+    slug: "tarlaya-ges-kurulur-mu",
+    title: "Tarlaya GES Kurulur mu? 2026 Kuralları",
+    excerpt:
+      "Hangi tarlaya güneş santrali kurulabilir, sulama için GES neden farklı, araziyi almadan önce neye bakmalı?",
+    description:
+      "Tarlaya güneş santrali kurmak için arazi sınıfı, büyük ova, sulama GES’i, ÇED ve tüketim şartı. Nisan 2026 yönetmeliğine göre.",
+    date: "2027-01-01",
+    category: "ges",
+    readTime: 4,
+    coverImage: "/images/blog/blog-tarla-ges.svg",
+    keywords: ["tarlaya ges kurulur mu", "marjinal tarım arazisi ges", "tarımsal sulama ges"],
+  },
+  {
+    slug: "ev-icin-dogru-sarj-unitesi-nasil-secilir",
+    title: "Evde Araç Şarjı: Hangi Güç, Hangi Priz?",
+    excerpt:
+      "7,4 kW mı, 11 kW mı, 22 kW mı? Günlük kilometrenize göre süre, fatura etkisi ve elektrikçiye sorulacak altı soru.",
+    description:
+      "Evde elektrikli araç şarjı için doğru gücü seçin: şarj süreleri, ev tipi prizin sınırı, 2027’deki 3.000 kWh sınırı ve gece tarifesi.",
+    date: "2026-03-11",
+    updated: "2027-01-01",
+    category: "ev-sarj",
+    readTime: 4,
+    coverImage: "/images/blog/blog-evde-sarj.svg",
+    keywords: ["evde elektrikli araç şarjı", "ev şarj ünitesi", "11 kW 22 kW şarj"],
+  },
+  {
     slug: "turkiyede-elektrikli-arac-sarj-agi-genisliyor",
     title: "Konya’da EV Şarj Ağı Genişliyor",
     excerpt:
@@ -26,19 +80,6 @@ export const blogPosts: BlogPost[] = [
     readTime: 4,
     coverImage: "/images/blog/blog-ev-ag.svg",
     keywords: ["konya şarj istasyonu", "elektrikli araç", "ev şarj istasyonu"],
-  },
-  {
-    slug: "ev-icin-dogru-sarj-unitesi-nasil-secilir",
-    title: "Ev İçin Şarj Ünitesi Seçimi",
-    excerpt:
-      "Konut tipi şarj istasyonu seçiminde güç, faz sayısı, güvenlik ve günlük kullanım senaryolarını nasıl dengelemelisiniz?",
-    description:
-      "Ev için doğru şarj ünitesi seçerken 7.4 kW, 11 kW ve 22 kW alternatifleri nasıl değerlendirilir? Pratik bir seçim rehberi.",
-    date: "2026-03-11",
-    category: "ev-sarj",
-    readTime: 6,
-    coverImage: "/images/blog/blog-ev-secim.svg",
-    keywords: ["ev şarj ünitesi", "22 kW şarj", "konut tipi şarj istasyonu"],
   },
   {
     slug: "avmler-icin-ev-sarj-istasyonu-yatirimi",
@@ -67,19 +108,6 @@ export const blogPosts: BlogPost[] = [
     keywords: ["ges danışmanlık konya", "güneş enerjisi fizibilite", "çatı ges"],
   },
   {
-    slug: "apartmanlarda-sarj-istasyonu-hukuki-surec",
-    title: "Apartmanda Şarj: Hukuki Süreç",
-    excerpt:
-      "Kat malikleri kararı, ortak alan elektrik kullanımı ve ücretlendirme modeli gibi kritik hukuki başlıkları sade dille ele alıyoruz.",
-    description:
-      "Apartman ve site projelerinde EV şarj istasyonu kurulumu için hukuki süreç, onay mekanizması ve işletme modeli rehberi.",
-    date: "2026-01-29",
-    category: "teknik-rehber",
-    readTime: 8,
-    coverImage: "/images/blog/blog-apartman.svg",
-    keywords: ["apartmanda şarj istasyonu", "site yönetimi ev şarj", "hukuki süreç"],
-  },
-  {
     slug: "transformator-seciminde-5-kritik-faktor",
     title: "Transformatör Seçiminde 5 Kritik Faktör",
     excerpt:
@@ -102,10 +130,19 @@ export function getBlogPostBySlug(slug: string) {
 }
 
 /**
+ * Returns the last revision date, or the publish date for untouched posts.
+ */
+export function getBlogPostDate(post: BlogPost) {
+  return post.updated ?? post.date;
+}
+
+/**
  * Returns the latest posts for the home page.
  */
 export function getLatestBlogPosts(limit = 3) {
-  return [...blogPosts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit);
+  return [...blogPosts]
+    .sort((a, b) => getBlogPostDate(b).localeCompare(getBlogPostDate(a)))
+    .slice(0, limit);
 }
 
 /**
@@ -125,6 +162,9 @@ export async function getBlogPostContent(slug: string) {
       import("@/content/blog/apartmanlarda-sarj-istasyonu-hukuki-surec.mdx"),
     "transformator-seciminde-5-kritik-faktor": () =>
       import("@/content/blog/transformator-seciminde-5-kritik-faktor.mdx"),
+    "cati-ges-saatlik-mahsuplasma": () =>
+      import("@/content/blog/cati-ges-saatlik-mahsuplasma.mdx"),
+    "tarlaya-ges-kurulur-mu": () => import("@/content/blog/tarlaya-ges-kurulur-mu.mdx"),
   } as const;
 
   const loader = loaders[slug as keyof typeof loaders];

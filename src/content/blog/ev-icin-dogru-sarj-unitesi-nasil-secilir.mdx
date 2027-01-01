@@ -1,31 +1,131 @@
-## Güç seçimi neden ilk karar?
+import { ArticleSources, ArticleSummary, ArticleTable } from "@/components/shared/ArticleBlocks";
 
-Ev tipi şarj ünitesi seçerken en çok duyulan üç değer 7.4 kW, 11 kW ve 22 kW oluyor. Bu sayılar cihazın teorik şarj kapasitesini gösterse de tek başına karar vermek için yeterli değil.
+<ArticleSummary>
 
-Doğru seçim için şu sorulara birlikte bakmak gerekir:
+- Günde 40 km yapan bir araç için gecede yaklaşık 8 kWh yeter. Bunu 7,4 kW’lık bir ünite bir saatten biraz fazla sürede doldurur.
+- Eviniz tek fazlıysa 7,4 kW, eviniz ve aracınız üç fazı destekliyorsa 11 kW çoğu kullanıcıya yeter. 22 kW’ı ancak aracınız destekliyorsa düşünün.
+- Ev tipi prizi düzenli şarj için değil, yedek çözüm olarak kullanın.
+- 2027’de yılda 3.000 kWh’yi aşan evlerin elektrik tarifesi değişiyor. Araç şarjı bu sınırı aşmanıza yol açabilir.
 
-- Evinizde tek faz mı, üç faz mı var?
-- Aracınızı çoğunlukla gece boyunca mı şarj edeceksiniz?
-- Aynı panodan başka hangi yükler besleniyor?
+</ArticleSummary>
 
-## 7.4 kW ne zaman mantıklı?
+## Önce günlük ihtiyacınızı hesaplayın
 
-Tek fazlı konutlarda, günlük kullanım mesafesi sınırlıysa ve araç akşamdan sabaha park halinde kalıyorsa 7.4 kW çoğu kullanıcı için yeterlidir. Bu senaryoda daha düşük yatırım maliyeti ile stabil bir çözüm elde edilir.
+Çoğu kişi cihazın gücüne bakarak başlar. Oysa belirleyici olan, günde kaç kilometre yaptığınızdır.
 
-## 11 kW ve 22 kW için ne gerekir?
+Yılda 15.000 km, günde yaklaşık 41 km eder. Araç 100 km’de 18 kWh harcıyorsa günlük ihtiyaç 7,4 kWh olur. Şarj sırasındaki yaklaşık yüzde 10 kaybı da eklediğinizde prizden 8,2 kWh çekersiniz.
 
-11 kW ve 22 kW çözümler, üç fazlı altyapı bulunan yapılarda daha anlamlı hale gelir. Özellikle:
+Kendi aracınızın tüketimini yol bilgisayarından okuyup aynı hesabı yapabilirsiniz.
 
-- Gün içinde sık araç kullanımı varsa
-- Aynı noktada daha kısa sürede enerji ihtiyacı oluşuyorsa
-- İleride ikinci araç veya ticari kullanım düşünülüyorsa
+## Hangi güç ne kadar sürede doldurur?
 
-yüksek güçlü çözüm tercih etmek daha doğru olabilir.
+<ArticleTable
+  caption="Bağlantı gücüne göre şarj süresi"
+  head={["Bağlantı", "Güç", "Günlük 41 km", "Bataryaya 40 kWh"]}
+  rows={[
+    ["Ev tipi priz", "En çok 2,7 kW", "3 saat", "16,5 saat"],
+    ["Tek faz, 16 A", "3,7 kW", "2 saat 15 dk", "12 saat"],
+    ["Tek faz, 32 A", "7,4 kW", "1 saat 10 dk", "6 saat"],
+    ["Üç faz, 16 A", "11 kW", "45 dk", "4 saat"],
+    ["Üç faz, 32 A", "22 kW", "20 dk", "2 saat"],
+  ]}
+  note="Süreler yaklaşıktır ve yüzde 10 kayıpla hesaplandı. Batarya dolmaya yaklaştıkça şarj yavaşlar."
+/>
 
-## Sadece cihaz değil, altyapı da önemlidir
+Araç geceyi evde geçiriyorsa 7,4 kW ile 11 kW arasındaki farkı günlük hayatta pek hissetmezsiniz. İkisi de sabaha kadar işi bitirir.
 
-Kablo kesiti, kaçak akım koruması, pano içi yerleşim ve yük dengeleme senaryosu; ürün seçiminden bağımsız düşünülemez. Bazen doğru çözüm daha güçlü cihaz değil, mevcut altyapıya en uyumlu cihaz olur.
+## 22 kW almak neden çoğu zaman gereksiz?
 
-## Pratik öneri
+AC şarjda hızı yalnızca duvardaki ünite belirlemez. Aracın içindeki şarj cihazının da bir sınırı vardır. Örneğin Hyundai, KONA Elektrik’te bu cihazın standart olarak 7,2 kW, isteğe bağlı olarak 10,5 kW olduğunu belirtiyor. Böyle bir araç 22 kW’lık üniteye takılsa da kendi sınırında şarj olur.
 
-Ev kullanıcıları için en sağlıklı yaklaşım, önce keşif yaptırmak ve ardından cihaz gücünü belirlemektir. Böylece hem güvenlik riski azalır hem de gereksiz yüksek maliyetli ürün seçiminin önüne geçilir.
+Faz sayısı da önemli. Üç fazlı 11 kW’lık ünite her fazdan 16 A verir. Tek fazla şarj olan bir araç bu üniteden yalnızca 3,7 kW alır. Aracınız tek fazlıysa 32 A’lık bir ünite daha hızlı şarj eder.
+
+Aracınızın AC şarj gücünü ve faz sayısını kullanım kılavuzundan öğrenin. Üniteyi buna ve evinizin elektrik altyapısına göre seçin.
+
+## Ev tipi priz kullanılır mı?
+
+Kullanılır ama düzenli şarj için uygun değildir. Hyundai, ev tipi prizlerin uzun süreli yüksek yük için tasarlanmadığını ve bu yöntemin yedek çözüm olarak kalması gerektiğini yazıyor.
+
+Her gece şarj edecekseniz panodan ayrı bir hat çektirip duvar tipi ünite taktırın. Taşınabilir bir cihaz kullanacaksanız ayrı hatta bağlı bir sanayi tipi priz, ev tipi prizden daha doğru bir seçimdir. İki durumda da işi yetkili bir elektrikçi yapmalıdır.
+
+## Elektrik faturanız nasıl etkilenir?
+
+EPDK, konutlar için yüksek tüketim sınırını 1 Ocak 2027’den itibaren yılda 3.000 kWh’ye indirdi. Sınır 2026’da 4.000 kWh idi. Evin bütün tüketimi bu hesaba girer.
+
+<ArticleTable
+  caption="Yalnızca araç şarjının yıllık tüketimi"
+  head={["Yılda", "Çekilen elektrik", "3.000 kWh sınırına göre"]}
+  rows={[
+    ["10.000 km", "2.000 kWh", "Evin geri kalanına 1.000 kWh kalır"],
+    ["15.000 km", "3.000 kWh", "Sınır tek başına dolar"],
+    ["20.000 km", "4.000 kWh", "Sınır aşılır"],
+  ]}
+  note="100 km’de 18 kWh tüketim ve yüzde 10 kayıp varsayıldı."
+/>
+
+Sınırı aşan evde enerji bedeli, piyasa fiyatı ile YEKDEM bedelinin toplamı 1,05 ile çarpılarak bulunur ve her ay değişir. Bu fiyat, tek zamanlı tarifenin yüksek kademesinden düşük olamaz. Bir tedarikçiyle ikili anlaşma yaparsanız anlaşmadaki fiyat geçerli olur.
+
+Enerjisa’nın açıklamasına göre yeni tarife, sınıra ulaşılan aydan sonraki üçüncü ayın ilk günü başlıyor ve takvim yılı boyunca sürüyor. Yeni yılda eski tarifeye dönebilmeniz için biten yılın toplam tüketimi sınırın altında kalmış olmalı.
+
+Bu yüzden evde şarjın maliyetini eski faturanıza bakarak hesaplamayın. Faturanızdaki yıllık tüketime aracın çekeceği elektriği ekleyin.
+
+### Gece tarifesine geçmek kazandırır mı?
+
+3.000 kWh sınırının altında kalan evlerde çoğu zaman hayır. 4 Nisan 2026 tarifesinde, vergiler hariç ve dağıtım bedeli dahil kWh fiyatları şöyle:
+
+- Tek zamanlı, günde ilk 8 kWh: 2,92 TL
+- Tek zamanlı, 8 kWh’nin üzeri: 4,32 TL
+- Üç zamanlı, gece 22.00 ile 06.00 arası: 2,94 TL
+- Üç zamanlı, akşam 17.00 ile 22.00 arası: 6,17 TL
+
+Yılda 3.000 kWh, günde ortalama 8,2 kWh eder. Yani tüketiminizin neredeyse tamamı zaten ucuz kademede kalır ve gece fiyatı bundan düşük değildir. Üç zamanlı tarifede ise akşam kullandığınız elektrik pahalılaşır.
+
+Tüketiminiz bazı aylarda çok yükseliyorsa sonuç değişebilir. Geçmeden önce iki tarifeyi kendi faturanızla karşılaştırın.
+
+## Kurulumdan önce elektrikçiye sorulacak altı soru
+
+1. Evim tek fazlı mı, üç fazlı mı?
+2. Panoda ve sözleşme gücümde yeterli pay var mı?
+3. Pano ile park yeri arasındaki mesafeye göre hangi kablo kesiti gerekiyor?
+4. Kaçak akım koruması, ünitenin kılavuzunda istenen tipte mi?
+5. Topraklama ölçüldü mü?
+6. Evde fırın ve klima çalışırken ünite gücünü kendiliğinden düşürüyor mu?
+
+Yalnızca kendi aracınız için kurduğunuz ünitenin bir şarj ağına bağlanması gerekmez. Apartmanda oturuyorsanız süreç farklıdır; [apartmanda şarj izinlerini ayrı bir yazıda](/blog/apartmanlarda-sarj-istasyonu-hukuki-surec) anlattık.
+
+Evinize uygun gücü birlikte belirlemek isterseniz [keşif için bize yazın](/iletisim).
+
+<ArticleSources
+  items={[
+    {
+      label: "EPDK’nın 15005 sayılı kararı, 31 Ekim 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-9.pdf",
+      detail: "Konutlar için 3.000 kWh sınırı ve 1,05 katsayısı",
+    },
+    {
+      label: "Enerjisa, limit değişikliği bilgilendirmesi",
+      href: "https://www.enerjisa.com.tr/musteri-bilgilendirme/son-kaynak-tedarik-tarifesi-limit-degisikligi-hakkinda-bilgilendirme",
+      detail: "Eski sınır ve yeni tarifeye geçiş zamanı",
+    },
+    {
+      label: "Son Kaynak Tedarik Tarifesi Tebliği değişikliği, 16 Kasım 2024",
+      href: "https://www.resmigazete.gov.tr/eskiler/2024/11/20241116-3.htm",
+      detail: "Sınırı aşan abonelikte fiyatın alt sınırı",
+    },
+    {
+      label: "Meram EDAŞ tarife tabloları",
+      href: "https://www.meramedas.com.tr/tr/epdk-kurul-kararlari-ulusal-tarifeler.html",
+      detail: "4 Nisan 2026’dan itibaren geçerli konut fiyatları ve saat dilimleri",
+    },
+    {
+      label: "Hyundai Türkiye, evde şarj",
+      href: "https://www.hyundai.com/tr/tr/elektrifikasyon/elektrikli-otomobil-sahibi-olmak/neden-elektrikli/sarj/evde-sarj.html",
+      detail: "Ev tipi prizin sınırı ve araç içi şarj cihazı örneği",
+    },
+    {
+      label: "Şarj Hizmeti Yönetmeliği değişikliği, 23 Mart 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/03/20260323-4.htm",
+      detail: "Madde 5: kendi ihtiyacı için kurulan üniteler",
+    },
+  ]}
+/>

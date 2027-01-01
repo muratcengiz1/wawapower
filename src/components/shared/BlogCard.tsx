@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { blogCategoryLabels } from "@/data/blog";
+import { blogCategoryLabels, getBlogPostDate } from "@/data/blog";
 import type { BlogPost } from "@/types";
 import { formatDate } from "@/lib/utils";
 
@@ -26,7 +26,7 @@ export function BlogCard({ post }: { post: BlogPost }) {
           <span className="rounded-full bg-secondary/10 px-3 py-1 text-secondary">
             {blogCategoryLabels[post.category]}
           </span>
-          <span>{formatDate(post.date)}</span>
+          <span>{formatDate(getBlogPostDate(post))}</span>
           <span>{post.readTime} dk</span>
         </div>
         <div>

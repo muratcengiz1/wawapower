@@ -69,6 +69,10 @@ export interface BlogPost {
   excerpt: string;
   description: string;
   date: string;
+  /** Last content revision; shown instead of `date` when set. */
+  updated?: string;
+  /** Person who confirmed the technical and legal content. */
+  reviewedBy?: string;
   category: BlogCategory;
   readTime: number;
   coverImage: string;

@@ -1,25 +1,142 @@
-## Ortak alanlarda ilk konu: karar mekanizması
+import { ArticleSources, ArticleSummary, ArticleTable } from "@/components/shared/ArticleBlocks";
 
-Apartman ve site projelerinde şarj istasyonu kurulumunun yalnızca teknik değil, yönetsel bir tarafı da vardır. Ortak alan kullanımı söz konusu olduğunda yönetim planı, kat malikleri kararı ve gider paylaşımı gibi başlıklar netleşmeden ilerlemek doğru olmaz.
+<ArticleSummary>
 
-## En çok karıştırılan konu: elektrik kimin üzerinden geçecek?
+- Ortak otoparktaki şarj ünitesinin elektrik tesisatı için yapı ruhsatı gerekmez. Proje, taahhütname ve belediye izni gerekir.
+- Kat maliklerinin onayı olmadan ortak alana ünite kurulamaz.
+- Yalnızca kendi aracınız için kurduğunuz ünitenin bir şarj ağına bağlanması zorunlu değildir. Ücretli şarj hizmeti ise lisanslı bir şarj ağı üzerinden verilir.
+- Ünite ortak sayaca bağlanacaksa 2027’de geçerli olan yıllık 3.000 kWh sınırını hesaba katın.
 
-Bu noktada tek bir cevap yoktur. Uygulama modeline göre:
+</ArticleSummary>
 
-- Bireysel hat ayrıştırılabilir
-- Ortak alan üzerinden ölçümleme yapılabilir
-- Operatör mantığında ücretli kullanım modeli kurulabilir
+## Yapı ruhsatı gerekir mi?
 
-Doğru yöntem, bina yapısına ve yönetim tercihine göre belirlenmelidir.
+Gerekmez. Planlı Alanlar İmar Yönetmeliği’nin 59. maddesi, site ve apartmanların ortak otoparkındaki şarj üniteleri için yapılması gereken elektrik tesisatını ruhsattan muaf tutuyor.
 
-## Teknik kararla hukuki karar birlikte ilerlemeli
+Muafiyet, izinsiz yapılabileceği anlamına gelmiyor. Aynı madde şunları şart koşuyor:
 
-Yönetim kararı alınmadan teknik keşif yapmak çoğu zaman eksik bilgiyle hareket etmeye neden olur. Aynı şekilde teknik uygunluk görülmeden mali veya hukuki model kurmak da risklidir. Sağlıklı süreç, bu iki ayağın paralel yürümesiyle oluşur.
+- Tesisat binanın taşıyıcı sistemini etkilemeyecek.
+- Kat Mülkiyeti Kanunu’na göre onay alınacak.
+- Uygulama projesi hazırlanacak ve teknik sorumluluğun üstlenildiğini gösteren bir taahhütnameyle belediyeye sunulacak.
+- Binanın projesindeki görünüşe bağlı kalınacak ve belediyeden izin alınacak.
 
-## Kullanıcı deneyimi neden önemli?
+Belediyeler ek belge isteyebilir. Projeye başlamadan önce listeyi belediyenizden almanız zaman kazandırır.
 
-Sakinlerin sistemi kolay kullanabilmesi, ücretlendirme mantığını anlayabilmesi ve olası arıza durumunda kime ulaşacağını bilmesi; projedeki kabul oranını doğrudan etkiler. Bu nedenle yalnızca kuruluma değil, kullanım senaryosuna da odaklanmak gerekir.
+## Kaç kat malikinin onayı gerekir?
 
-## Özet
+Kat Mülkiyeti Kanunu’nda şarj ünitelerine özel bir madde yok. Duruma göre iki farklı kural gündeme geliyor.
 
-Apartmanlarda şarj istasyonu kurulumu mümkündür; ancak başarılı olması için hukuki çerçeve, altyapı uygunluğu ve işletme modeli birlikte ele alınmalıdır.
+<ArticleTable
+  caption="Kat Mülkiyeti Kanunu’na göre onay"
+  head={["Durum", "Gereken onay", "20 dairelik binada"]}
+  rows={[
+    [
+      "Bir malik ortak alanda kendisi için tesisat yaptırıyor (md. 19)",
+      "Maliklerin beşte dördünün yazılı rızası",
+      "16 malik",
+    ],
+    [
+      "Bina, ortak kullanım için ünite kuruyor (md. 42)",
+      "Hem malik sayısının hem arsa payının çoğunluğu",
+      "En az 11 malik ve arsa payının yarısından fazlası",
+    ],
+  ]}
+  note="Örnekte her dairenin ayrı bir maliki olduğu varsayıldı."
+/>
+
+Hangi kuralın uygulanacağı projenin kime hizmet ettiğine bağlıdır. Yönetim planınızda ortak alanlarla ilgili ayrı bir hüküm de olabilir. Binada itiraz varsa kararı almadan önce bir avukata danışın.
+
+Giderler konusunda kanun daha açık: Ortak alandaki faydalı bir yeniliğin masrafını, ondan yararlananlar yararlandıkları oranda öder (md. 42). Yenilik çok masraflı veya lüks sayılıyorsa, yararlanmak istemeyen malik gidere katılmak zorunda değildir (md. 43).
+
+## Elektrik hangi sayaçtan gelecek?
+
+<ArticleTable
+  caption="Üç bağlantı yolu"
+  head={["Bağlantı", "Şarj ağı gerekir mi?", "Dikkat edilecek nokta"]}
+  rows={[
+    [
+      "Dairenin kendi sayacı",
+      "Hayır",
+      "Kablo ortak alandan geçtiği için onay yine gerekir",
+    ],
+    [
+      "Binanın ortak sayacı",
+      "Ticari faaliyet yoksa hayır",
+      "Her aracın tüketimi ayrı ölçülmeli",
+    ],
+    [
+      "Lisanslı şarj ağı işletmecisi",
+      "Evet",
+      "Hizmet ücretlidir; şartları sözleşme belirler",
+    ],
+  ]}
+/>
+
+Şarj Hizmeti Yönetmeliği’nin 5. maddesine göre, ticari faaliyet göstermeyen özel istasyonlar ve yalnızca kendi ihtiyacınız için kurduğunuz üniteler bir şarj ağına bağlanmak zorunda değil.
+
+Ortak sayaçtan alınan elektriği maliyetine paylaşmak ile üzerine kâr koyup satmak aynı şey değildir. Sakinler serbest tüketici olarak ortak sayaçtan birlikte elektrik alıyorsa bu elektriğin kârla yeniden satılması yasak (Tüketici Hizmetleri Yönetmeliği md. 6).
+
+Kendi daire sayacınızdan komşunuza elektrik vermek ise kâr etmeseniz bile usulsüz kullanım sayılabilir (aynı yönetmelik md. 48). Ortak sayaçtan paylaşım yapacaksanız dağıtım şirketinden önceden yazılı görüş alın.
+
+Şarj ağına bağlı olmadan ticari amaçla elektrik vermek de usulsüz kullanım sayılıyor. Dağıtım şirketi bunu EPDK’ya bildiriyor, yetkili idareye ve defterdarlığa ihbar ediyor (Şarj Hizmeti Yönetmeliği md. 32).
+
+## 2027’de ortak sayaç için 3.000 kWh sınırı
+
+EPDK, 1 Ocak 2027’den itibaren konutlar için yüksek tüketim sınırını yılda 3.000 kWh olarak belirledi. Karar asansör, hidrofor ve merdiven aydınlatması gibi ortak alan sayaçlarını da kapsıyor. Sınırı aşan ve bir tedarikçiyle ikili anlaşması olmayan abonelikte enerji bedeli sabit tarifeyle değil, her ay değişen piyasa fiyatına göre hesaplanıyor.
+
+Yılda 15.000 km yapan bir elektrikli araç yaklaşık 3.000 kWh elektrik çeker. Yani tek bir araç bile ortak sayacı sınıra taşıyabilir. Bu hesapta 100 km’de 18 kWh tüketim ve yüzde 10 şarj kaybı varsaydık.
+
+Ortak sayaca bağlı ünitenin hangi abone grubundan faturalanacağını kurulumdan önce dağıtım şirketine sorun.
+
+## Adım adım süreç
+
+1. **Keşif yaptırın.** Panodaki boş güç, kablo yolu ve otopark yerleri belirlenir.
+2. **Yönetim planını okuyun.** Otopark yerlerinin ve ortak alanların nasıl kullanılacağı orada yazar.
+3. **Kararı yazılı alın.** Toplantı tutanağına aşağıdaki başlıkları ekleyin.
+4. **Projeyi belediyeye sunun.** Uygulama projesi ve taahhütname birlikte verilir.
+5. **Dağıtım şirketine danışın.** Elektrik projesi onayı ve kabul işlemi gerekip gerekmediğini sorun. Güç yetmiyorsa artış başvurusu yapın; bu, takvimi uzatabilir.
+6. **Kurulum ve testten sonra belgeleri saklayın.** Proje, izin yazısı ve ölçüm raporu yönetimde kalsın.
+
+### Kararda yazması gerekenler
+
+- Ünitenin yeri ve kimlerin kullanacağı
+- Kurulum masrafını kimin ödeyeceği
+- Elektriğin hangi sayaçtan alınacağı ve nasıl paylaştırılacağı
+- Bakım, arıza ve sigortadan kimin sorumlu olduğu
+- Sonradan elektrikli araç alan sakinlerin sisteme nasıl katılacağı
+
+Son madde en çok unutulan konudur. İlk ünite panodaki gücün tamamını kullanırsa ikinci araç için altyapıyı yeniden kurmak gerekir. Yük yönetimi yapan bir sistem, eldeki gücü araçlar arasında paylaştırır.
+
+Binanızın altyapısının uygun olup olmadığını öğrenmek için [bizden keşif isteyebilirsiniz](/iletisim). Ev tipi üniteler arasında seçim yapıyorsanız [evde şarj yazımıza](/blog/ev-icin-dogru-sarj-unitesi-nasil-secilir) bakın.
+
+<ArticleSources
+  items={[
+    {
+      label: "Planlı Alanlar İmar Yönetmeliği",
+      href: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5",
+      detail: "Madde 59, ikinci fıkra: ruhsat gerekmeyen işler",
+    },
+    {
+      label: "634 sayılı Kat Mülkiyeti Kanunu",
+      href: "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.634.pdf",
+      detail: "Madde 19, 42 ve 43: ortak alanda tesis, yenilik ve giderler",
+    },
+    {
+      label: "Şarj Hizmeti Yönetmeliği değişikliği, 23 Mart 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/03/20260323-4.htm",
+      detail: "Madde 5 ve 32’nin güncel hali",
+    },
+    {
+      label: "Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği",
+      href: "https://www.resmigazete.gov.tr/eskiler/2018/05/20180530-2.htm",
+      detail: "Madde 6 ve 48: ortak sayaç ve usulsüz kullanım",
+    },
+    {
+      label: "EPDK’nın 15005 sayılı kararı, 31 Ekim 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-9.pdf",
+      detail: "2027 için 3.000 kWh sınırı",
+    },
+  ]}
+>
+  Bu yazı genel bilgi verir, hukuki danışmanlık yerine geçmez.
+</ArticleSources>

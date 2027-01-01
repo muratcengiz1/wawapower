@@ -1,4 +1,5 @@
 import type { MDXComponents } from "mdx/types";
+import Link from "next/link";
 
 /**
  * Provides consistent typography styles for imported MDX content.
@@ -37,6 +38,14 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     ),
     li: ({ className, ...props }) => (
       <li className={`pl-1 ${className ?? ""}`} {...props} />
+    ),
+    a: ({ className, href = "", ...props }) => (
+      <Link
+        href={href}
+        className={`font-medium text-secondary underline underline-offset-4 hover:text-primary ${className ?? ""}`}
+        {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        {...props}
+      />
     ),
     blockquote: ({ className, ...props }) => (
       <blockquote

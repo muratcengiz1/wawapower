@@ -1,0 +1,117 @@
+import { ArticleSources, ArticleSummary, ArticleTable } from "@/components/shared/ArticleBlocks";
+import { HourlyNettingChart } from "@/components/shared/HourlyNettingChart";
+
+<ArticleSummary>
+
+- 1 Mayıs 2026’dan beri iş yerlerinde güneşten üretilen elektrik ile tüketim ay sonunda değil, saat saat karşılaştırılıyor.
+- Gündüz çalışan iş yerleri bu değişiklikten daha az, gece de çalışanlar daha çok etkileniyor.
+- Evlerde aylık hesap sürüyor.
+- Çatıya sığan en büyük sistem artık her zaman en kazançlı sistem değil. Gücü gündüz tüketiminize göre seçin.
+
+</ArticleSummary>
+
+## Ne değişti?
+
+Güneş sistemi kurduğunuzda ürettiğiniz elektrik tüketiminizden düşülür. Buna mahsuplaşma denir.
+
+Eskiden bu hesap ay sonunda yapılıyordu. Öğlen fazla üretip şebekeye verdiğiniz elektrik, aynı ayın gecelerinde kullandığınız elektrikten düşülüyordu. Yeni kuralda her saat kendi içinde kapanıyor. Öğlen 13.00’te kullanmadığınız elektrik o saatin fazlası sayılıyor ve satılıyor. Gece kullandığınız elektriği ise şebekeden satın alıyorsunuz.
+
+Kural, 12 Mayıs 2019’dan sonra bağlantı hakkı kazanan (çağrı mektubu alan) tesisler için geçerli. Aynı dönemde kurulan ev sistemlerinde hesap aylık yapılmaya devam ediyor.
+
+## Aynı çatı, iki farklı sonuç
+
+<HourlyNettingChart />
+
+Atölye en çok elektriği güneşin en güçlü olduğu saatlerde kullanıyor. Soğuk depo ise gündüz de gece de benzer miktarda elektrik çekiyor. Bu yüzden öğlen üretiminin büyük kısmı fazla kalıyor.
+
+Bir yılın tamamına baktığımızda tablo şöyle:
+
+<ArticleTable
+  caption="Konya’da 100 kWp çatı: üretimin ne kadarı tüketimle eşleşiyor?"
+  head={["Kullanım", "Aylık hesapta", "Saatlik hesapta", "Satılan fazla"]}
+  rows={[
+    ["Gündüz çalışan atölye, 6 gün", "%86", "%68", "50.500 kWh"],
+    ["Okul, yazın kapalı", "%77", "%55", "71.000 kWh"],
+    ["Gece gündüz çalışan soğuk depo", "%89", "%44", "88.400 kWh"],
+  ]}
+  note="Yıllık üretim 157.800 kWh, yıllık tüketim de aynı miktarda kabul edildi. Oranlar 2025 Konya güneş verisi ve örnek tüketim eğrileriyle hesaplandı."
+/>
+
+## Satılan elektrik neden daha az kazandırır?
+
+Ürettiğiniz anda kullandığınız elektrik için şebekeye hiçbir şey ödemezsiniz. Böylece hem enerji bedelinden hem dağıtım bedelinden tasarruf edersiniz.
+
+Fazla elektriği sattığınızda ise yalnızca enerjinin karşılığını alırsınız. Alçak gerilimde dağıtım bedeli kWh başına ticarethanelerde 2,48 TL, sanayi abonelerinde 1,83 TL’dir (4 Nisan 2026 tarifesi, vergiler hariç).
+
+Örnekteki atölye, soğuk depoya göre yılda yaklaşık 37.900 kWh daha fazla elektriği doğrudan kullanıyor. Yalnızca dağıtım bedeli açısından aradaki fark, ticarethane tarifesinde yılda yaklaşık 94.000 TL, sanayi tarifesinde 69.000 TL. Şebekeye verdiğiniz elektrik için ayrıca ödenen dağıtım bedeli bu hesaba dahil değil.
+
+Yılda 15.000 kWh’den fazla tüketen iş yerleri enerjiyi sabit tarifeden değil, piyasaya bağlı tarifeden veya ikili anlaşmayla alır. Bu yüzden geri ödeme hesabında kendi faturanızdaki birim fiyatı kullanın.
+
+## Bilmeniz gereken beş kural
+
+1. **Güç sınırı:** Sistemin gücü, bağlantı anlaşmanızdaki sözleşme gücünü aşamaz. Sanayi tesislerinde bu sınır iki katıdır (md. 5).
+2. **Alım süresi:** Fazla elektrik, sistem devreye girdikten sonra on yıl boyunca satın alınır (md. 26).
+3. **Yıllık sınır:** Yıllık üretim, yıllık tüketiminizin iki katını geçerse aşan kısımdan doğan fazlaya ödeme yapılmaz (md. 26).
+4. **Tüketim şartı:** O ay hiç tüketim yoksa verilen elektriğe ödeme yapılmaz (md. 28).
+5. **Batarya:** Üretim tesisinin gücüne kadar depolama kurulabilir. Ancak bataryadan şebekeye verilen elektriğe ödeme yapılmaz. Bu miktar ayrı ölçülemiyorsa fazla elektriğin tamamı ödemesiz kalır (ek md. 3). Batarya, satmak için değil kendi tüketiminiz için anlamlıdır.
+
+## 2027’de ödenecek resmî bedeller
+
+<ArticleTable
+  caption="Güneş sistemi için başvuru, onay ve yıllık işletim bedelleri"
+  head={["Kurulu güç", "Başvuru", "Proje onayı", "Kabul", "Yıllık işletim"]}
+  rows={[
+    ["50 kW’a kadar", "0 TL", "0 TL", "0 TL", "0 TL"],
+    ["50–100 kW", "4.304 TL", "2.811 TL", "5.350 TL", "20.649 TL"],
+    ["100–250 kW", "4.304 TL", "9.002 TL", "15.771 TL", "20.649 TL"],
+  ]}
+  note="Yıllık işletim, tedarik şirketine (8.610 TL) ve şebeke işletmecisine (12.039 TL) ödenen iki bedelin toplamıdır. Kurulum, proje çizimi ve bağlantı hattı bu tabloda yok."
+/>
+
+50 kW’ın biraz üzerine çıkmayı düşünüyorsanız bu bedelleri de hesaba katın.
+
+## Gücü doğru seçmek için ne yapmalı?
+
+1. **Tüketim verinizi isteyin.** Dağıtım şirketi, son 24 ayın tüketimini gösteren belgeyi yılda iki kez ücretsiz vermek zorunda. Sayacınız uzaktan okunuyorsa saatlik veriyi de sorun.
+2. **Gündüz tüketiminizi bulun.** Özellikle 09.00 ile 16.00 arasına ve hafta sonlarına bakın.
+3. **Kaydırılabilecek işleri öğlene alın.** Kompresör, soğutma, yıkama ve araç şarjı bunun için uygundur.
+4. **İki veya üç farklı güçle hesap yaptırın.** Küçük sistem bazen daha kısa sürede geri öder.
+
+Saatlik verinizle birlikte [bize başvurursanız](/iletisim) çatınıza uygun gücü beraber hesaplayalım. Sisteminizi araziye kurmayı düşünüyorsanız önce [tarla kurallarını](/blog/tarlaya-ges-kurulur-mu) okuyun.
+
+<ArticleSources
+  items={[
+    {
+      label: "Elektrik Piyasasında Lisanssız Elektrik Üretim Yönetmeliği",
+      href: "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=31502&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5",
+      detail: "Madde 5, 26 ve 28, ek madde 3, geçici madde 13",
+    },
+    {
+      label: "EPDK kararları 15217-5, 6, 7, 9 ve 12, 31 Aralık 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-25.pdf",
+      detail: "2027 başvuru, işletim, proje onay ve kabul bedelleri",
+    },
+    {
+      label: "EPDK’nın 15005 sayılı kararı, 31 Ekim 2026",
+      href: "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-9.pdf",
+      detail: "İş yerleri için 15.000 kWh sınırı",
+    },
+    {
+      label: "Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği",
+      href: "https://www.resmigazete.gov.tr/eskiler/2018/05/20180530-2.htm",
+      detail: "Madde 56: geçmiş 24 ayın tüketim belgesi",
+    },
+    {
+      label: "Meram EDAŞ tarife tabloları",
+      href: "https://www.meramedas.com.tr/tr/epdk-kurul-kararlari-ulusal-tarifeler.html",
+      detail: "4 Nisan 2026’dan itibaren geçerli dağıtım bedeli",
+    },
+    {
+      label: "GES Atlası, Konya",
+      href: "https://gesatlasi.com.tr/il/konya",
+      detail: "1 kWp için yılda 1.578 kWh üretim (PVGIS verisi)",
+    },
+  ]}
+>
+  Hesaplar örnektir, yatırım tavsiyesi değildir. Kesin sonuç için kendi tüketim veriniz gerekir.
+</ArticleSources>

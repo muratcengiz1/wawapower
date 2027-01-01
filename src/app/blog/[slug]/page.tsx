@@ -73,8 +73,14 @@ export default async function BlogPostPage({ params }: PageProps) {
                 {post.title}
               </h1>
               <p className="text-sm text-slate-500">
-                {formatDate(post.date)} • {post.readTime} dk okuma
+                {post.updated
+                  ? `Güncellendi: ${formatDate(post.updated)}`
+                  : formatDate(post.date)}{" "}
+                • {post.readTime} dk okuma
               </p>
+              {post.reviewedBy ? (
+                <p className="text-sm text-slate-500">Kontrol eden: {post.reviewedBy}</p>
+              ) : null}
             </div>
             <div className="relative aspect-[16/8] overflow-hidden rounded-[2rem] bg-slate-100">
               <Image

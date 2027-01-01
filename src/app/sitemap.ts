@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { blogPosts } from "@/data/blog";
+import { blogPosts, getBlogPostDate } from "@/data/blog";
 import { infrastructureServices } from "@/data/infrastructure-services";
 import { products } from "@/data/products";
 import { transformers } from "@/data/transformers";
@@ -48,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...blogPosts.map((post) => ({
       url: absoluteUrl(`/blog/${post.slug}`),
-      lastModified: new Date(post.date),
+      lastModified: new Date(getBlogPostDate(post)),
     })),
   ];
 }
