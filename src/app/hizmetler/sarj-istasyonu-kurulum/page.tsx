@@ -1,6 +1,5 @@
-import Image from "next/image";
-
 import { FaqList } from "@/components/shared/FaqList";
+import { IllustratedSteps } from "@/components/shared/IllustratedSteps";
 import { InquiryForm } from "@/components/shared/InquiryForm";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { PageHero } from "@/components/shared/PageHero";
@@ -44,29 +43,9 @@ export default function InstallationServicePage() {
       />
       <section className="pb-16">
         <div className="section-shell space-y-12">
-          <div className="panel overflow-hidden p-5 sm:p-6">
-            <Image
-              src="/images/kurulum-konya.svg"
-              alt="EV şarj istasyonu kurulum süreci görseli"
-              width={1200}
-              height={720}
-              className="h-auto w-full rounded-[1.5rem]"
-            />
-          </div>
-
           <section className="space-y-6">
             <h2 className="text-3xl font-semibold">Kurulum süreci</h2>
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {installationTimeline.map((step, index) => (
-                <div key={step.title} className="panel p-6">
-                  <p className="text-sm font-semibold uppercase tracking-[0.24em] text-primary">
-                    Adım {index + 1}
-                  </p>
-                  <h3 className="mt-3 text-2xl font-semibold">{step.title}</h3>
-                  <p className="mt-3 text-sm leading-7 text-slate-600">{step.description}</p>
-                </div>
-              ))}
-            </div>
+            <IllustratedSteps steps={installationTimeline} label="Adım" />
           </section>
 
           <section className="space-y-6">

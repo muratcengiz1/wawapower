@@ -1,5 +1,4 @@
-import Image from "next/image";
-
+import { FieldMap } from "@/components/shared/FieldMap";
 import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
@@ -34,15 +33,7 @@ export default function AboutPage() {
               kararından devreye alma aşamasına kadar bütüncül destek sunuyoruz.
             </p>
           </div>
-          <div className="panel overflow-hidden p-5 sm:p-6">
-            <Image
-              src="/images/hakkimizda-konya.svg"
-              alt="Wawa Power ekip ve mühendislik yaklaşımı görseli"
-              width={1100}
-              height={760}
-              className="h-auto w-full rounded-[1.5rem]"
-            />
-          </div>
+          <FieldMap />
         </div>
       </section>
 

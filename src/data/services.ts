@@ -31,23 +31,53 @@ export const serviceSummaries = [
  * Installation timeline steps for the EV service page.
  */
 export const installationTimeline: ProcessStep[] = [
-  { title: "Keşif", description: "Saha ziyareti, otopark ve kablo güzergâhı analizi." },
+  {
+    title: "Keşif",
+    description: "Saha ziyareti, otopark ve kablo güzergâhı analizi.",
+    image: {
+      src: "/images/kurulum/1-kesif.svg",
+      alt: "Boş bir park yerinde iki teknik görevli, pano ile cihazın takılacağı duvar arasındaki kablo yolunu ölçüyor.",
+    },
+  },
   {
     title: "Elektrik Analizi",
     description: "Mevcut pano, güç kapasitesi ve koruma elemanlarının değerlendirilmesi.",
+    image: {
+      src: "/images/kurulum/2-analiz.svg",
+      alt: "Kapağı açık elektrik panosunda ölçüm yapan teknisyen ve yükün sınırın altında kaldığını gösteren grafik.",
+    },
   },
-  { title: "Teklif", description: "Ürün, kurulum ve ek altyapı maliyetlerinin netleştirilmesi." },
+  {
+    title: "Teklif",
+    description: "Ürün, kurulum ve ek altyapı maliyetlerinin netleştirilmesi.",
+    image: {
+      src: "/images/kurulum/3-teklif.svg",
+      alt: "Kalemleri yazılı teklif belgesi; arkada müşteriyle el sıkışan görevli ve duvarda planlanan kablo yolu.",
+    },
+  },
   {
     title: "Altyapı",
     description: "Kablo, pano, koruma ve taşıyıcı sistem hazırlıklarının tamamlanması.",
+    image: {
+      src: "/images/kurulum/4-altyapi.svg",
+      alt: "Merdivendeki teknisyen duvara döşenen kablo kanalına makaradan gelen kabloyu çekiyor.",
+    },
   },
   {
     title: "Montaj",
     description: "Cihaz yerleşimi, bağlantılar ve etiketleme işlemlerinin yapılması.",
+    image: {
+      src: "/images/kurulum/5-montaj.svg",
+      alt: "Teknisyen şarj cihazını duvara takıyor; kablo kanalı panodan cihaza kadar tamamlanmış.",
+    },
   },
   {
     title: "Devreye Alma",
     description: "Test, kullanıcı eğitimi ve güvenli teslim sürecinin tamamlanması.",
+    image: {
+      src: "/images/kurulum/6-devreye-alma.svg",
+      alt: "Mavi otomobil yeni cihazdan şarj oluyor; görevli müşteriyle el sıkışarak teslim ediyor.",
+    },
   },
 ];
 
@@ -125,26 +155,50 @@ export const gesProcess: ProcessStep[] = [
   {
     title: "Fizibilite Analizi",
     description: "Tüketim verisi, saha ölçümü ve yatırım geri dönüş senaryoları hazırlanır.",
+    image: {
+      src: "/images/ges/1-fizibilite.svg",
+      alt: "Bir işletmenin boş çatısında ölçüm yapılıyor; üstte güneşin yolu ve aylık üretim grafiği var.",
+    },
   },
   {
     title: "Bağlantı Başvurusu",
     description: "Lisanssız GES başvurusu elektrik dağıtım şirketine yapılır; evrak ve takip yürütülür.",
+    image: {
+      src: "/images/ges/2-basvuru.svg",
+      alt: "Onaylı başvuru belgesi, binanın yanındaki trafoya ve elektrik hattına bağlanıyor.",
+    },
   },
   {
     title: "Mühendislik Projesi",
     description: "Elektrik, mekanik ve saha yerleşim tasarımları detaylandırılır.",
+    image: {
+      src: "/images/ges/3-proje.svg",
+      alt: "Çatıda kesik çizgilerle panel yerleşim planı; önde masadaki projeyi inceleyen iki mühendis.",
+    },
   },
   {
     title: "Ekipman Temini",
     description: "Panel, inverter, konstrüksiyon ve yardımcı ekipman seçimi yapılır.",
+    image: {
+      src: "/images/ges/4-ekipman.svg",
+      alt: "Panel paletleri taşıyan kamyon sahaya geliyor; görevliler malzemeyi teslim alıyor.",
+    },
   },
   {
     title: "EPC Kurulum",
     description: "Saha uygulaması, test ve geçici kabul süreçleri yönetilir.",
+    image: {
+      src: "/images/ges/5-kurulum.svg",
+      alt: "Vinç panelleri çatıya kaldırıyor; çatıdaki ekip panel sıralarını yerine takıyor.",
+    },
   },
   {
     title: "İşletme & Bakım",
     description: "Verim takibi, saha kontrolleri ve üretim optimizasyonu sağlanır.",
+    image: {
+      src: "/images/ges/6-isletme.svg",
+      alt: "Panellerle kaplı çatı üretim yapıyor; teknisyen günlük üretim eğrisini tabletinden izliyor.",
+    },
   },
 ];
 

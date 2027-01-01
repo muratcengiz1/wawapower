@@ -1,10 +1,9 @@
-import Image from "next/image";
-
 import { FaqList } from "@/components/shared/FaqList";
 import { InquiryForm } from "@/components/shared/InquiryForm";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { PageHero } from "@/components/shared/PageHero";
 import { ParkingRevenueCalculator } from "@/components/shared/ParkingRevenueCalculator";
+import { SmartParking } from "@/components/shared/SmartParking";
 import {
   siteManagerFaqs,
   siteManagerReasons,
@@ -44,15 +43,7 @@ export default function SiteManagersPage() {
       />
       <section className="pb-16">
         <div className="section-shell space-y-12">
-          <div className="panel overflow-hidden p-5 sm:p-6">
-            <Image
-              src="/images/site-yoneticileri.svg"
-              alt="Site yönetimleri için EV şarj altyapısı görseli"
-              width={1200}
-              height={720}
-              className="h-auto w-full rounded-[1.5rem]"
-            />
-          </div>
+          <SmartParking />
 
           <section className="grid gap-6 lg:grid-cols-3">
             {siteManagerReasons.map((item) => (

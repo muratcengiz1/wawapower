@@ -109,6 +109,8 @@ export interface FaqItem {
 export interface ProcessStep {
   title: string;
   description: string;
+  /** Drawing of what happens in this step. */
+  image?: { src: string; alt: string };
 }
 
 export interface NavigationItem {
