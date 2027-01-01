@@ -1,3 +1,6 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+
 import { FaqList } from "@/components/shared/FaqList";
 import { IllustratedSteps } from "@/components/shared/IllustratedSteps";
 import { InquiryForm } from "@/components/shared/InquiryForm";
@@ -40,6 +43,25 @@ export default function GesConsultingPage() {
       />
       <section className="pb-16">
         <div className="section-shell space-y-12">
+          <section className="panel flex flex-col gap-6 p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-2xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl">
+                Yerinize güneş santrali kurulur mu?
+              </h2>
+              <p className="mt-3 text-base leading-7 text-slate-600">
+                Çatınızı ya da arazinizi anlatın. Simülatör uygun gücü, yıllık kazancı ve yasal
+                şartları göstersin.
+              </p>
+            </div>
+            <Link
+              href="/ges-simulatoru"
+              className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition hover:bg-primary-700"
+            >
+              GES simülatörünü aç
+              <ArrowRight className="ml-2 size-4" aria-hidden="true" />
+            </Link>
+          </section>
+
           <section className="space-y-6">
             <h2 className="text-3xl font-semibold">6 aşamalı süreç</h2>
             <IllustratedSteps steps={gesProcess} label="Aşama" accent="accent" />

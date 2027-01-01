@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/urunler/transformatorler/guc",
     "/hizmetler/sarj-istasyonu-kurulum",
     "/hizmetler/ges-danismanlik",
+    "/ges-simulatoru",
     "/hizmetler/site-yoneticileri-icin",
     ...Object.values(infrastructureServices).map((service) => service.path),
   ];
