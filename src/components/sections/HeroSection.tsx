@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronRight, ShieldCheck, Zap } from "lucide-react";
 
+import { DotScene } from "@/components/shared/DotScene";
 import { buttonVariants } from "@/components/ui/button";
 import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
  */
 export function HeroSection() {
   return (
-    <section className="gradient-hero relative -mt-16 overflow-hidden pb-20 pt-36 text-white sm:pb-24 sm:pt-40 lg:-mt-20 lg:min-h-[88vh] lg:pt-52">
+    <section className="gradient-hero relative -mt-16 overflow-hidden pb-20 pt-20 text-white sm:pb-24 sm:pt-24 lg:-mt-20 lg:min-h-[88vh] lg:pt-52">
       <div className="absolute inset-0 opacity-20">
         <div
           className="absolute inset-0"
@@ -93,18 +93,13 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="relative animate-fade-in">
+          <div className="relative order-first min-w-0 animate-fade-in lg:order-none">
             <div className="absolute inset-x-[8%] top-[12%] h-24 rounded-full bg-primary/30 blur-3xl" />
-            <div className="panel relative overflow-hidden border-white/10 bg-white/8 p-5 shadow-[0_40px_100px_-45px_rgba(45,101,169,0.45)]">
-              <Image
-                src="/images/hero-sarj.svg"
-                alt="Wawa Power enerji altyapısı görseli"
-                width={900}
-                height={720}
-                className="h-auto w-full rounded-[1.5rem]"
-                priority
-              />
-            </div>
+            <DotScene
+              shapes={["bolt", "charger", "pylon", "panel"]}
+              label="Wawa Power enerji altyapısı görseli"
+              className="h-56 sm:h-80 lg:h-[clamp(440px,64vh,620px)]"
+            />
           </div>
         </div>
       </div>

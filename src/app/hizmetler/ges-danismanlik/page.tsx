@@ -37,6 +37,7 @@ export default function GesConsultingPage() {
         primaryCta={{ href: "/iletisim", label: "GES Fizibilite Al" }}
         secondaryCta={{ href: "/blog", label: "Rehber Yazıları" }}
         accent="accent"
+        scene={{ shape: "panel", label: "Güneş paneli görseli" }}
       />
       <section className="pb-16">
         <div className="section-shell space-y-12">

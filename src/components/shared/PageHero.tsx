@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+import { DotScene } from "@/components/shared/DotScene";
 import { buttonVariants } from "@/components/ui/button";
+import type { ShapeName } from "@/lib/dot-scene/shapes";
 import { cn } from "@/lib/utils";
 
 /**
@@ -14,6 +16,7 @@ export function PageHero({
   primaryCta,
   secondaryCta,
   accent = "primary",
+  scene,
 }: {
   eyebrow: string;
   title: string;
@@ -21,6 +24,8 @@ export function PageHero({
   primaryCta?: { href: string; label: string };
   secondaryCta?: { href: string; label: string };
   accent?: "primary" | "accent";
+  /** Animated shape shown beside the text, or above it on small screens. */
+  scene?: { shape: ShapeName; label: string };
 }) {
   return (
     <section className="relative overflow-hidden pb-14 pt-12 sm:pb-20 sm:pt-16">
@@ -33,7 +38,23 @@ export function PageHero({
         )}
       />
       <div className="section-shell relative">
-        <div className="panel overflow-hidden px-6 py-10 sm:px-10 lg:px-12">
+        <div
+          className={cn(
+            "panel overflow-hidden px-6 py-10 sm:px-10 lg:px-12",
+            scene &&
+              "grid gap-6 pt-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center lg:gap-10 lg:pt-10"
+          )}
+        >
+          {scene ? (
+            <div className="min-w-0 pb-11 lg:order-last">
+              <DotScene
+                shapes={[scene.shape]}
+                surface="light"
+                label={scene.label}
+                className="h-44 sm:h-64 lg:h-80"
+              />
+            </div>
+          ) : null}
           <div className="max-w-3xl space-y-6">
             <span className="eyebrow">{eyebrow}</span>
             <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl">

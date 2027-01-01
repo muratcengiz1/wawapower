@@ -1,3 +1,4 @@
+import type { ShapeName } from "@/lib/dot-scene/shapes";
 import type { FaqItem, LeadType, ProcessStep } from "@/types";
 
 export type InfrastructureServiceKey =
@@ -15,6 +16,8 @@ export interface InfrastructureServiceContent {
   metaDescription: string;
   description: string;
   leadType: LeadType;
+  /** Animated shape in the page header. */
+  scene: { shape: ShapeName; label: string };
   keywords: string[];
   summary: string;
   capabilities: string[];
@@ -42,6 +45,7 @@ export const infrastructureServices: Record<
     description:
       "Enerji tesisleri, GES sahaları, trafo merkezleri ve endüstriyel işletmeler için ölçüm, izleme, kontrol ve raporlama altyapısını projeden devreye almaya kadar kuruyoruz.",
     leadType: "scada",
+    scene: { shape: "scada", label: "SCADA izleme ekranı ve saha birimleri görseli" },
     keywords: [
       "scada yapım işleri",
       "enerji scada otomasyon",
@@ -117,6 +121,7 @@ export const infrastructureServices: Record<
     description:
       "Sanayi tesisleri, ticari yapılar ve enerji üretim sahaları için orta gerilim ve alçak gerilim elektrik altyapılarını güvenli, ölçeklenebilir ve mevzuata uyumlu şekilde planlıyoruz.",
     leadType: "og-ag-sebekesi",
+    scene: { shape: "distribution", label: "Direk tipi trafo ve tesis besleme hattı görseli" },
     keywords: [
       "og ag elektrik şebekesi",
       "orta gerilim proje",
@@ -187,6 +192,7 @@ export const infrastructureServices: Record<
     description:
       "Kablo güzergahı planlama, kanal-boru altyapısı, saha koordinasyonu ve elektriksel devreye alma adımlarıyla yeraltı enerji tesislerini güvenli ve sürdürülebilir şekilde kuruyoruz.",
     leadType: "yeralti-tesisleri",
+    scene: { shape: "underground", label: "Yeraltı kablosu kesiti görseli" },
     keywords: [
       "yeraltı elektrik tesisleri",
       "yeraltı kablo altyapısı",
@@ -257,6 +263,7 @@ export const infrastructureServices: Record<
     description:
       "Enerji üretim sahaları, trafo merkezleri ve endüstriyel tesisler için enerji nakil hattı güzergahını, bağlantı senaryosunu ve saha uygulamasını teknik gerekliliklere göre planlıyoruz.",
     leadType: "enerji-nakil-hatlari",
+    scene: { shape: "pylon", label: "Enerji nakil hattı direği görseli" },
     keywords: [
       "enerji nakil hattı",
       "enh projelendirme",

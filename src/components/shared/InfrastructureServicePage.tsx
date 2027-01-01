@@ -46,6 +46,7 @@ export function InfrastructureServicePage({
         description={service.description}
         primaryCta={{ href: "/iletisim", label: "Teklif İste" }}
         secondaryCta={{ href: "tel:+905334998150", label: "Hemen Ara" }}
+        scene={service.scene}
       />
 
       <section className="pb-16">

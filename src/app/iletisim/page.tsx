@@ -1,5 +1,7 @@
 import { ExternalLink, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
+import { ContactLocationSection } from "@/components/sections/ContactLocationSection";
+import { DotScene } from "@/components/shared/DotScene";
 import { InquiryForm } from "@/components/shared/InquiryForm";
 import { TrackedAnchor } from "@/components/shared/TrackedAnchor";
 import { siteConfig, socialLinks } from "@/data/site";
@@ -11,9 +13,6 @@ export const metadata = createMetadata({
     "Wawa Power ile iletişime geçin. Şarj istasyonu kurulumu, enerji altyapısı, SCADA ve mühendislik talepleriniz için form doldurun.",
   path: "/iletisim",
 });
-
-const googleMapsEmbedUrl =
-  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3380.9719362419955!2d32.534330075556134!3d37.92161028872288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d08fd60af2134b%3A0x5da4cca852442fb3!2sFevzi%C3%A7akmak%2C%2010638.%20Sk.%20KONYA%20T%C4%B0CARET%20MERKEZ%C4%B0%2C%2042210%20Karatay%2FKonya!5e1!3m2!1str!2str!4v1780320014217!5m2!1str!2str";
 
 /**
  * Renders the contact page with validated inquiry form and contact details.
@@ -106,17 +105,18 @@ export default function ContactPage() {
             <p className="mt-2 text-sm leading-7 text-slate-600">
               {siteConfig.addressLine}
             </p>
-            <iframe
-              title="Wawa Power Google Maps konumu"
-              src={googleMapsEmbedUrl}
-              className="mt-5 min-h-[300px] w-full rounded-[1.5rem] border-0 sm:min-h-[360px]"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
+            <div className="mt-5 pb-11">
+              <DotScene
+                shapes={["pin"]}
+                surface="light"
+                label="Konum iğnesi görseli"
+                className="h-56 sm:h-64"
+              />
+            </div>
           </div>
         </div>
       </div>
+      <ContactLocationSection />
     </section>
   );
 }

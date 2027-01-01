@@ -25,6 +25,16 @@ export const siteConfig = {
   addressLocality: "Karatay",
   addressRegion: "Konya",
   addressCountry: "TR",
+  /** Opens the Google Maps entry of Konya Ticaret Merkezi (KTM). */
+  googleMapsUrl: "https://www.google.com/maps?cid=6747743165014618035",
+  /** Where the office is inside KTM. `floor` counts up from the ground floor, which is 0. */
+  office: {
+    block: "KTM B Blok",
+    street: "Medcezir Caddesi",
+    floor: 1,
+    floorCount: 2,
+    unit: 125,
+  },
   logoPath: "/images/logo-wawapower.png",
   provinces: ["Türkiye"],
 };

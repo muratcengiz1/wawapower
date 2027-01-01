@@ -1,0 +1,56 @@
+/* Entrance of the contact map: the street is drawn, then the pin drops and sends out two rings.
+   "still" is the finished map, also used without JavaScript, while paused and with reduced motion. */
+.ring {
+  opacity: 0;
+}
+
+.map[data-state="waiting"] .street {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.map[data-state="waiting"] .pin {
+  opacity: 0;
+}
+
+.map[data-state="playing"] .street {
+  stroke-dasharray: 1;
+  animation: draw 1.4s ease-in-out 0.2s backwards;
+}
+
+.map[data-state="playing"] .pin {
+  animation: drop 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) 0.9s backwards;
+}
+
+.map[data-state="playing"] .ring {
+  animation: spread 1.5s ease-out 1.5s 2;
+}
+
+.map[data-state="playing"] .ringLate {
+  animation-delay: 2s;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-130px);
+  }
+}
+
+@keyframes spread {
+  from {
+    opacity: 0.8;
+    transform: scale(0.4);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}

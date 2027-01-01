@@ -40,6 +40,7 @@ export default function InstallationServicePage() {
         description="Konut, işyeri ve çok kullanıcılı otopark alanlarında doğru cihaz seçimi, doğru altyapı ve güvenli devreye alma ile anahtar teslim kurulum yapıyoruz."
         primaryCta={{ href: "/iletisim", label: "Ücretsiz Keşif İste" }}
         secondaryCta={{ href: "/urunler/sarj-istasyonlari", label: "Ürünleri İncele" }}
+        scene={{ shape: "charger", label: "Elektrikli araç şarj istasyonu görseli" }}
       />
       <section className="pb-16">
         <div className="section-shell space-y-12">
